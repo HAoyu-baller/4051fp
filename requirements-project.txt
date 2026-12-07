@@ -1,0 +1,8 @@
+# PyTorch 2.7.1+cu128 is supplied by the server base environment.
+# Full resolved provenance: manifests/pip-freeze.txt.
+transformers==4.51.3
+accelerate==1.6.0
+alfworld==0.4.2
+textworld==1.7.0
+sentencepiece==0.2.3
+huggingface-hub==0.36.2

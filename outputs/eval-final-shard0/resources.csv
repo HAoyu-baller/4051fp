@@ -1,0 +1,2 @@
+run,run_id,gpu_resident_seconds,gpu_resident_hours,gpu_residency_complete,gpu_resident_seconds_is_lower_bound,peak_gpu_memory_bytes,peak_gpu_memory_complete,source
+/mnt/data/ruan/4051fp/runs/eval-final-shard0,7ad79d33d362424c9a47c1d0b1133331,3111.468055375037,0.8642966820486213,True,False,15888956416,True,/mnt/data/ruan/4051fp/runs/eval-final-shard0/run_summary.json

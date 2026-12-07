@@ -1,0 +1,51 @@
+{
+  "repository": "https://github.com/noahshinn/reflexion",
+  "commit": "218cf0ef1df84b05ce379dd4a8e47f17766733a0",
+  "files": [
+    {
+      "path": "alfworld_runs/alfworld_trial.py",
+      "url": "https://raw.githubusercontent.com/noahshinn/reflexion/218cf0ef1df84b05ce379dd4a8e47f17766733a0/alfworld_runs/alfworld_trial.py",
+      "sha256": "fd5ca08e13baed73d65d3c3b156ad4f1e82f94afc72444c53d45cbd208efc6a7"
+    },
+    {
+      "path": "alfworld_runs/env_history.py",
+      "url": "https://raw.githubusercontent.com/noahshinn/reflexion/218cf0ef1df84b05ce379dd4a8e47f17766733a0/alfworld_runs/env_history.py",
+      "sha256": "b41ee4eacbdb6f98b136f88ae2051de4bb65b583742c952ff100230090c87d0e"
+    },
+    {
+      "path": "alfworld_runs/generate_reflections.py",
+      "url": "https://raw.githubusercontent.com/noahshinn/reflexion/218cf0ef1df84b05ce379dd4a8e47f17766733a0/alfworld_runs/generate_reflections.py",
+      "sha256": "d7fbe4af7ff21ce9bc73ad2bcf16bf265682d1fb3554dc62985f3ada09997ef7"
+    },
+    {
+      "path": "alfworld_runs/utils.py",
+      "url": "https://raw.githubusercontent.com/noahshinn/reflexion/218cf0ef1df84b05ce379dd4a8e47f17766733a0/alfworld_runs/utils.py",
+      "sha256": "581cbd0eb677e8b535bb98bd2f7ef2a6c3d6fd7db71e261f1e93fa95844709a8"
+    },
+    {
+      "path": "alfworld_runs/base_config.yaml",
+      "url": "https://raw.githubusercontent.com/noahshinn/reflexion/218cf0ef1df84b05ce379dd4a8e47f17766733a0/alfworld_runs/base_config.yaml",
+      "sha256": "d95e445ae3b3fc1f277a6ebd613678bf2c46a39a4975d8a12a85d642e8d40016"
+    },
+    {
+      "path": "alfworld_runs/reflexion_few_shot_examples.txt",
+      "url": "https://raw.githubusercontent.com/noahshinn/reflexion/218cf0ef1df84b05ce379dd4a8e47f17766733a0/alfworld_runs/reflexion_few_shot_examples.txt",
+      "sha256": "5040995a3cdc88bce30fa26bec3ca4875ced8db98b7b2859f5c1614deec716e7"
+    },
+    {
+      "path": "alfworld_runs/prompts/alfworld_3prompts.json",
+      "url": "https://raw.githubusercontent.com/noahshinn/reflexion/218cf0ef1df84b05ce379dd4a8e47f17766733a0/alfworld_runs/prompts/alfworld_3prompts.json",
+      "sha256": "a10976b4ae99f4802aa9e621933bb71065ae103f2bd273a24466ab1005fbc45a"
+    },
+    {
+      "path": "alfworld_runs/main.py",
+      "url": "https://raw.githubusercontent.com/noahshinn/reflexion/218cf0ef1df84b05ce379dd4a8e47f17766733a0/alfworld_runs/main.py",
+      "sha256": "847b7b5eb8a374f5a2220a7e371089ab71d8ecea1484eeab03e5acafded864e0"
+    },
+    {
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/noahshinn/reflexion/218cf0ef1df84b05ce379dd4a8e47f17766733a0/LICENSE",
+      "sha256": "6e9db9e62fe5597c3f04a620136eadb7eb8e8f77ebb0e820f7098546fb8a08e6"
+    }
+  ]
+}

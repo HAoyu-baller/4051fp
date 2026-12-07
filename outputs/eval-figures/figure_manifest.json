@@ -1,0 +1,268 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-11-23T02:42:57.304446+00:00",
+  "split": "eval",
+  "N_tasks": 30,
+  "synthetic_fixture": false,
+  "destination": "General course-paper figures; no specific publisher compliance claim",
+  "script_sha256": "55ad48177b8b6d4b7d3b0f093535ce7b72aa60ff0c3326bb7194eabebb899bb3",
+  "analysis_sha256": "e6d56ac14457390a7483d1c326afe436a9d7491d577f3da950dfc289bf063b62",
+  "manifest_sha256": "adaecd7f1b431d0820ee79d393cfc242b53711acf7112dfec97b77fd45c8337e",
+  "manifest_task_order": [
+    "json_2.1.1/valid_unseen/pick_two_obj_and_place-KeyChain-None-Safe-219/trial_T20190909_012027_782483/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_two_obj_and_place-SoapBar-None-GarbageCan-424/trial_T20190909_064053_839817/game.tw-pddl",
+    "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220656_510400/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Potato-None-GarbageCan-10/trial_T20190907_161853_945788/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-Cabinet-424/trial_T20190908_214946_567644/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Egg-None-Microwave-10/trial_T20190909_120632_691361/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Apple-None-Fridge-10/trial_T20190906_182259_116320/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_two_obj_and_place-SoapBar-None-Cabinet-424/trial_T20190909_081720_491733/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_two_obj_and_place-CD-None-Safe-308/trial_T20190907_050942_897916/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_two_obj_and_place-PepperShaker-None-Drawer-10/trial_T20190908_010306_215435/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Plate-None-CounterTop-10/trial_T20190908_213533_897289/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_two_obj_and_place-Pillow-None-Sofa-219/trial_T20190907_163327_486300/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Lettuce-None-CounterTop-10/trial_T20190909_123133_763972/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-10/trial_T20190907_171806_406231/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-10/trial_T20190907_183807_477267/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_and_place_simple-SaltShaker-None-Cabinet-10/trial_T20190906_191445_723170/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Mug-None-Cabinet-10/trial_T20190909_021200_669381/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_two_obj_and_place-PepperShaker-None-Drawer-10/trial_T20190912_221141_608117/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_two_obj_and_place-Pillow-None-Sofa-219/trial_T20190907_163240_345855/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_two_obj_and_place-KeyChain-None-Safe-219/trial_T20190909_011803_423115/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Spatula-None-Drawer-10/trial_T20190907_080730_211959/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Lettuce-None-CounterTop-10/trial_T20190909_174807_646433/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Mug-None-CoffeeMachine-10/trial_T20190907_221208_560499/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_and_place_simple-SaltShaker-None-Drawer-10/trial_T20190909_021613_077537/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Tomato-None-GarbageCan-10/trial_T20190908_225453_272533/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Egg-None-GarbageCan-10/trial_T20190908_113523_123938/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_and_place_simple-Mug-None-Desk-308/trial_T20190909_203041_433487/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_and_place_simple-PepperShaker-None-Drawer-10/trial_T20190906_184021_215264/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_and_place_simple-Vase-None-Safe-219/trial_T20190908_205221_748352/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Bread-None-CounterTop-10/trial_T20190908_091835_825830/game.tw-pddl"
+  ],
+  "input_files": [
+    {
+      "path": "/Users/ruanhaoyu/Documents/Codex/2026-10-28/ni-a-b/work/4051fp/outputs/eval-analysis/analysis.json",
+      "sha256": "e6d56ac14457390a7483d1c326afe436a9d7491d577f3da950dfc289bf063b62"
+    },
+    {
+      "path": "/Users/ruanhaoyu/Documents/Codex/2026-10-28/ni-a-b/work/4051fp/outputs/eval-analysis/condition_metrics.csv",
+      "sha256": "f73313de3a155aa7fb80da7d53b405cd6b373a46d037c28d89c5bb001d698806"
+    },
+    {
+      "path": "/Users/ruanhaoyu/Documents/Codex/2026-10-28/ni-a-b/work/4051fp/outputs/eval-analysis/paired_comparisons.csv",
+      "sha256": "dc5f9e45f973f8e0b97648e464ad1232b832d09bd6c6a81a0d12c693186402ba"
+    },
+    {
+      "path": "/Users/ruanhaoyu/Documents/Codex/2026-10-28/ni-a-b/work/4051fp/outputs/eval-analysis/per_task.csv",
+      "sha256": "6e91c87e60466402cac893708e4e502c3f044da11663fbd31c0ea902082a509f"
+    },
+    {
+      "path": "/Users/ruanhaoyu/Documents/Codex/2026-10-28/ni-a-b/work/4051fp/outputs/eval-analysis/run_resources.csv",
+      "sha256": "398f1f43b022f9763efe65ae4680ab65f23f7fbe6aa88b34327596d2ce80fba0"
+    }
+  ],
+  "source_runs": [
+    "/mnt/data/ruan/4051fp/runs/eval-final-shard0",
+    "/mnt/data/ruan/4051fp/runs/eval-final-shard1"
+  ],
+  "versions": {
+    "python": "3.12.5 (v3.12.5:ff3bc82f7c9, Aug  7 2024, 05:32:06) [Clang 13.0.0 (clang-1300.0.29.30)]",
+    "matplotlib": "3.10.8",
+    "numpy": "1.26.4",
+    "Pillow": "11.2.1"
+  },
+  "font": {
+    "family": "Arial",
+    "path": "/System/Library/Fonts/Supplemental/Arial.ttf",
+    "sha256": "525979822591a3447cfc49d943d6f7683508e25543407871c0ed8fed05fd2bd9",
+    "pdf_requested_type": 42,
+    "svg_text": "Editable text; recipient needs the font or its fallback"
+  },
+  "palette": {
+    "A": "#595959",
+    "B": "#0072B2",
+    "C": "#B45F06"
+  },
+  "markers": {
+    "A": "o",
+    "B": "s",
+    "C": "^"
+  },
+  "figures": [
+    {
+      "name": "figure1_success",
+      "caption": "The unit is a task: the same 30 fixed held-out evaluation tasks are paired across A (no reflection), B (original reflection), and C (revised reflection). Up to three attempts are allowed. This is small-sample, single-model/seed course evidence with limited representativeness; related tasks and layouts may induce dependence. Points show first-attempt (S1) and within-three-attempt (S3) success proportions. Whiskers are pointwise two-sided 95% Wilson intervals without continuity correction; labels give n/N. Colors and marker shapes redundantly identify conditions. These intervals describe task-level sampling uncertainty under a binomial working model, not between-seed variability, and do not test paired differences.",
+      "alt_text": "Two point-and-whisker panels of task success, with task counts and Wilson intervals.",
+      "width_mm": 180.0,
+      "height_mm": 88.0,
+      "source_table": "source_data/figure1_success.csv",
+      "files": [
+        {
+          "path": "figure1_success.png",
+          "sha256": "4d9ce3eb05ea2e0af4ec6599b57fb680a6be2870324bddd781acf53c274ae979",
+          "bytes": 91775,
+          "pixels": [
+            2125,
+            1039
+          ],
+          "dpi": [
+            299.9994,
+            299.9994
+          ],
+          "mode": "RGBA",
+          "opaque": true
+        },
+        {
+          "path": "figure1_success.pdf",
+          "sha256": "e5ac80b0f26431f18d53638ecd5e5ffaf3709af99eb80c697c62f71257f3d7c1",
+          "bytes": 25671,
+          "contains_FontFile2": true,
+          "contains_Type3": false
+        },
+        {
+          "path": "figure1_success.svg",
+          "sha256": "281dc83c26be916dbc6efc6b86d2691b61587a11981601b412197b5699b0a90c",
+          "bytes": 20528
+        }
+      ]
+    },
+    {
+      "name": "figure2_outcomes",
+      "caption": "The unit is a task: the same 30 fixed held-out evaluation tasks are paired across A (no reflection), B (original reflection), and C (revised reflection). Up to three attempts are allowed. This is small-sample, single-model/seed course evidence with limited representativeness; related tasks and layouts may induce dependence. Each column is one task in the original frozen manifest order; no outcome sorting or task exclusion is used. Rows are conditions. Filled colored cells labeled 1 mean final success; white cells labeled 0 mean final failure. Labels remain interpretable without color. Exact task IDs and first/final outcomes are supplied in source data.",
+      "alt_text": "Binary matrix showing the same tasks across A/B/C, in frozen manifest order.",
+      "width_mm": 180.0,
+      "height_mm": 61.0,
+      "source_table": "source_data/figure2_outcomes.csv",
+      "files": [
+        {
+          "path": "figure2_outcomes.png",
+          "sha256": "9dfe30a561d5aacfaaaf24c9e71a25afc92067883e474375c224119e3642838d",
+          "bytes": 74008,
+          "pixels": [
+            2125,
+            720
+          ],
+          "dpi": [
+            299.9994,
+            299.9994
+          ],
+          "mode": "RGBA",
+          "opaque": true
+        },
+        {
+          "path": "figure2_outcomes.pdf",
+          "sha256": "823ed64a466eb895cb03c29f70a82c0a3a46e53ae284bde0c60595eba6db03e0",
+          "bytes": 36430,
+          "contains_FontFile2": true,
+          "contains_Type3": false
+        },
+        {
+          "path": "figure2_outcomes.svg",
+          "sha256": "da4a45779502445e7ce771d042104a1bba5052cd63e9830d11a13831b61d322f",
+          "bytes": 55826
+        }
+      ]
+    },
+    {
+      "name": "figure3_costs",
+      "caption": "The unit is a task: the same 30 fixed held-out evaluation tasks are paired across A (no reflection), B (original reflection), and C (revised reflection). Up to three attempts are allowed. This is small-sample, single-model/seed course evidence with limited representativeness; related tasks and layouts may induce dependence. Panels show measured total model calls, input tokens, and output tokens, including reflection and prior interrupted computation. Axis unit scaling is labeled and recorded. No error bars are shown for these observed sums. If any contributing measurements are unknown, that condition/metric is labeled NA with measured task coverage; the raw observed partial sum remains in source data and is not displayed as a complete total. GPU residency includes shared run/loading overhead and is reported per unique run in run_resources.csv, never assigned to conditions or added to model inference time. Costs can fall through earlier success or premature failure and should be interpreted together with outcomes.",
+      "alt_text": "Three panels of measured total calls and input/output tokens; unavailable totals are explicit.",
+      "width_mm": 180.0,
+      "height_mm": 86.0,
+      "source_table": "source_data/figure3_costs.csv",
+      "files": [
+        {
+          "path": "figure3_costs.png",
+          "sha256": "783ac4c12acf2d569fa0f0bbf9d265b57ff5727203f3a0eba59ae3a0a45b353f",
+          "bytes": 113186,
+          "pixels": [
+            2125,
+            1015
+          ],
+          "dpi": [
+            299.9994,
+            299.9994
+          ],
+          "mode": "RGBA",
+          "opaque": true
+        },
+        {
+          "path": "figure3_costs.pdf",
+          "sha256": "0091e839d6ccc71ce8705916566df3ba623b65c30254ca6d429cdf664804f37f",
+          "bytes": 26513,
+          "contains_FontFile2": true,
+          "contains_Type3": false
+        },
+        {
+          "path": "figure3_costs.svg",
+          "sha256": "3c252e1031a071d1af7d19e92c04fda4efc65d5b5ea8aa9f230cad7e00192160",
+          "bytes": 24778
+        }
+      ],
+      "axis_scaling": [
+        {
+          "metric": "model_calls",
+          "divide_by": 1,
+          "axis_unit": "count"
+        },
+        {
+          "metric": "input_tokens",
+          "divide_by": 1000000,
+          "axis_unit": "millions"
+        },
+        {
+          "metric": "output_tokens",
+          "divide_by": 1000,
+          "axis_unit": "thousands"
+        }
+      ]
+    }
+  ],
+  "qa": {
+    "status": "Codex RGB visual and source-label inspection completed; team review remains outstanding",
+    "required": [
+      "Check fonts and clipping",
+      "Check interval and n/N labels",
+      "Inspect grayscale readability",
+      "Compare plotted values and task order to source tables",
+      "Check caption and cost completeness"
+    ],
+    "record": "visual_review.json",
+    "record_sha256": "417ad1c1302a7d22d2d3499b76593b88480ba3c7825315c653b750c54db57e22"
+  },
+  "derived_source_files": [
+    {
+      "path": "source_data/analysis.json",
+      "sha256": "e6d56ac14457390a7483d1c326afe436a9d7491d577f3da950dfc289bf063b62"
+    },
+    {
+      "path": "source_data/condition_metrics.csv",
+      "sha256": "f73313de3a155aa7fb80da7d53b405cd6b373a46d037c28d89c5bb001d698806"
+    },
+    {
+      "path": "source_data/figure1_success.csv",
+      "sha256": "adbff5bc8483287c7190e830e275d990bf6275fb010f06de9753aea6b2f681e8"
+    },
+    {
+      "path": "source_data/figure2_outcomes.csv",
+      "sha256": "c51f3c933df7a338fd88f158da5cd005f25641c2e462c6e4f40f68770b6f169c"
+    },
+    {
+      "path": "source_data/figure3_costs.csv",
+      "sha256": "5fdc9c8dedc8cee6422b4b8a129670e791d485be947ca9ca265b42318e280f3d"
+    },
+    {
+      "path": "source_data/paired_comparisons.csv",
+      "sha256": "dc5f9e45f973f8e0b97648e464ad1232b832d09bd6c6a81a0d12c693186402ba"
+    },
+    {
+      "path": "source_data/per_task.csv",
+      "sha256": "6e91c87e60466402cac893708e4e502c3f044da11663fbd31c0ea902082a509f"
+    },
+    {
+      "path": "source_data/run_resources.csv",
+      "sha256": "398f1f43b022f9763efe65ae4680ab65f23f7fbe6aa88b34327596d2ce80fba0"
+    }
+  ]
+}

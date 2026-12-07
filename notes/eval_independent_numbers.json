@@ -1,0 +1,190 @@
+{
+  "reviewed_at_utc": "2026-11-23T03:35:29.040624+00:00",
+  "scope": "Independent raw-log arithmetic and source checks; AI assistant review, not human certification",
+  "outcomes": {
+    "A": {
+      "S1": 5,
+      "S3": 5,
+      "N": 30,
+      "recovery_n": 0,
+      "recovery_N": 25,
+      "cost": {
+        "model_calls": 2090,
+        "input_tokens": 4188359,
+        "output_tokens": 46258,
+        "model_wall_seconds": 977.5312040186836,
+        "task_wall_seconds": 1851.5399801918538
+      }
+    },
+    "B": {
+      "S1": 5,
+      "S3": 12,
+      "N": 30,
+      "recovery_n": 7,
+      "recovery_N": 25,
+      "cost": {
+        "model_calls": 1956,
+        "input_tokens": 4352391,
+        "output_tokens": 52543,
+        "model_wall_seconds": 1081.709287984937,
+        "task_wall_seconds": 1909.045786363131
+      }
+    },
+    "C": {
+      "S1": 5,
+      "S3": 14,
+      "N": 30,
+      "recovery_n": 9,
+      "recovery_N": 25,
+      "cost": {
+        "model_calls": 1873,
+        "input_tokens": 3942966,
+        "output_tokens": 43581,
+        "model_wall_seconds": 920.2454730314785,
+        "task_wall_seconds": 1739.4276478750398
+      }
+    }
+  },
+  "contrasts": {
+    "C-B": {
+      "first_only": 5,
+      "second_only": 3,
+      "both": 9,
+      "neither": 13,
+      "rd": 0.06666666666666667,
+      "exact_p": 0.7265625,
+      "holm_p": 0.7265625
+    },
+    "B-A": {
+      "first_only": 7,
+      "second_only": 0,
+      "both": 5,
+      "neither": 18,
+      "rd": 0.23333333333333334,
+      "exact_p": 0.015625,
+      "holm_p": 0.03125
+    },
+    "C-A": {
+      "first_only": 9,
+      "second_only": 0,
+      "both": 5,
+      "neither": 16,
+      "rd": 0.3,
+      "exact_p": 0.00390625,
+      "holm_p": 0.01171875
+    }
+  },
+  "primary_bootstrap_95_ci": [
+    -0.13333333333333333,
+    0.26666666666666666
+  ],
+  "raw_counts": {
+    "task_conditions": 90,
+    "attempts": 230,
+    "env_steps": 5829,
+    "model_calls": 5919
+  },
+  "resources": {
+    "runs": [
+      {
+        "run": "dev-ab-v1",
+        "run_id": "1e7cdc7a842e4718bf5b4971b3925f3d",
+        "seconds": 876.0862178870011,
+        "peak_bytes": 15905504256
+      },
+      {
+        "run": "dev-ab-v2-shard0",
+        "run_id": "31584137f1e74773b17948e8234ba699",
+        "seconds": 765.0330307449913,
+        "peak_bytes": 15797967872
+      },
+      {
+        "run": "dev-ab-v2-shard1",
+        "run_id": "4f07333a38ac41a5b8164cebd5f242c8",
+        "seconds": 741.2160804410232,
+        "peak_bytes": 15888946688
+      },
+      {
+        "run": "dev-c-v1-shard0",
+        "run_id": "707789e0a96a4cd0ba6dc09e807ca9ed",
+        "seconds": 305.63029653398553,
+        "peak_bytes": 15770556928
+      },
+      {
+        "run": "dev-c-v1-shard1",
+        "run_id": "a0db92ec716c4e758f24bda6e841dc20",
+        "seconds": 278.16897661500843,
+        "peak_bytes": 15838844928
+      },
+      {
+        "run": "dev-pilot-v1",
+        "run_id": "9d87e5e5ba9e4d1c866ec8cf79ad2d5f",
+        "seconds": 72.21818197099492,
+        "peak_bytes": 15749316096
+      },
+      {
+        "run": "dev-pilot-v2",
+        "run_id": "7b7ddf1b00ca403b9744292b0040ef12",
+        "seconds": 38.37499977002153,
+        "peak_bytes": 15708298752
+      },
+      {
+        "run": "dev-pilot-v3",
+        "run_id": "b18c61a5a6d14ef0bcc93d31bdf10e2c",
+        "seconds": 141.18310857500182,
+        "peak_bytes": 15876286976
+      },
+      {
+        "run": "eval-final-shard0",
+        "run_id": "7ad79d33d362424c9a47c1d0b1133331",
+        "seconds": 3111.468055375037,
+        "peak_bytes": 15888956416
+      },
+      {
+        "run": "eval-final-shard1",
+        "run_id": "cdad1e961de24879b490e44fcff283cd",
+        "seconds": 2435.416430554993,
+        "peak_bytes": 15929439744
+      }
+    ],
+    "project_card_hours": 2.4346653829077938,
+    "eval_card_hours": 1.540801246091675,
+    "project_peak_allocated_bytes": 15929439744,
+    "project_peak_allocated_GiB": 14.835446834564209
+  },
+  "C_vs_B_relative_change_percent": {
+    "model_calls": -4.243353783231085,
+    "input_tokens": -9.40689841514698,
+    "output_tokens": -17.05650609976591,
+    "model_wall_seconds": -14.926729089498847,
+    "task_wall_seconds": -8.884969637696628
+  },
+  "reflection_descriptives": {
+    "A": {
+      "count": 0,
+      "output_tokens": 0,
+      "mean_tokens": null,
+      "at_generation_cap": 0
+    },
+    "B": {
+      "count": 47,
+      "output_tokens": 12008,
+      "mean_tokens": 255.48936170212767,
+      "at_generation_cap": 45
+    },
+    "C": {
+      "count": 43,
+      "output_tokens": 4176,
+      "mean_tokens": 97.11627906976744,
+      "at_generation_cap": 0
+    }
+  },
+  "evidence_hashes": {
+    "outputs/eval-analysis/analysis.json": "e6d56ac14457390a7483d1c326afe436a9d7491d577f3da950dfc289bf063b62",
+    "outputs/eval-final-trajectories.json": "d86d6384692ba6f68a14a491354b2c7fef23bbf24dea4f850033d49873f00649",
+    "outputs/summary/summary.json": "9c7f05137569e57d0f3c8e8369c902b3bb5c03abb57e2a8e7f995f17945efa55",
+    "outputs/eval-figures/figure_manifest.json": "f6736fc00b3c89ad69d685a5d84d6def7ed759f04608ed03b6e4b0792ae32828",
+    "manifests/evaluation_freeze.json": "ca1c959cba84800cac1f6db952f98416df6823111e666058e752925c8bcf00fa"
+  },
+  "checks": "All assertions passed: raw won and counts, exact memory transfer, same complete first attempt, unique calls, result costs, export source rows, fixed file hashes, roster, Wilson, exact/Holm, seeded bootstrap, 10-run GPU ledger and figure hash chain"
+}

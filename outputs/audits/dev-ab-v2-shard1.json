@@ -1,0 +1,3376 @@
+{
+  "schema_version": 1,
+  "run": "/mnt/data/ruan/4051fp/runs/dev-ab-v2-shard1",
+  "run_id": "4f07333a38ac41a5b8164cebd5f242c8",
+  "audited_at_utc": "2026-11-23T01:39:11.142244+00:00",
+  "status": "pass",
+  "counts": {
+    "pass": 337,
+    "skipped": 22
+  },
+  "scope": "Audit logged observations only. Cannot prove unlogged events or hidden simulator state. Executed prefixes can reveal failures but cannot establish a complete-run pass. Historical interrupted executions remain partial even after a successful resume.",
+  "sources": [
+    {
+      "path": "/mnt/data/ruan/4051fp/runs/dev-ab-v2-shard1/metadata.json",
+      "sha256": "5df0eeec260f645f7fccaa906d12e82ad19c8321571d86841853a0a2e3adfc5d"
+    },
+    {
+      "path": "/mnt/data/ruan/4051fp/runs/dev-ab-v2-shard1/tasks/4eeb58fc6be179e5_A/events.jsonl",
+      "sha256": "40114b838d6120f2593a24114e3e225599737ab569f22365e5e829ec23337f8e"
+    },
+    {
+      "path": "/mnt/data/ruan/4051fp/runs/dev-ab-v2-shard1/tasks/4eeb58fc6be179e5_A/result.json",
+      "sha256": "0b98dd27ecf4007cccbe2562e558612612ade00f691d3c0d1df268b545d95337"
+    },
+    {
+      "path": "/mnt/data/ruan/4051fp/runs/dev-ab-v2-shard1/tasks/4eeb58fc6be179e5_B/events.jsonl",
+      "sha256": "e70b698502797b6a36b27cae815e15c89fb06e98485d86652dbd883e73671db6"
+    },
+    {
+      "path": "/mnt/data/ruan/4051fp/runs/dev-ab-v2-shard1/tasks/4eeb58fc6be179e5_B/result.json",
+      "sha256": "649b05e02a0c244a803fa08157bf3f5b3d31b944306d78644454bbbcd72866fd"
+    },
+    {
+      "path": "/mnt/data/ruan/4051fp/runs/dev-ab-v2-shard1/tasks/cccd42fe02636e24_A/events.jsonl",
+      "sha256": "2f366652d9009eb4e1b275edc06ada262ad8f14ae31639f036b2d5506d166a57"
+    },
+    {
+      "path": "/mnt/data/ruan/4051fp/runs/dev-ab-v2-shard1/tasks/cccd42fe02636e24_A/result.json",
+      "sha256": "f9ca4306b752eb92882431c09e4747fe2b2ae6a0072896ab0ccb3e5c8be2a1a7"
+    },
+    {
+      "path": "/mnt/data/ruan/4051fp/runs/dev-ab-v2-shard1/tasks/cccd42fe02636e24_B/events.jsonl",
+      "sha256": "4d8183fe95f6eacdc0dd6dc7d2bdcab4a2fa055a5fa97ae64c75d75d5213d976"
+    },
+    {
+      "path": "/mnt/data/ruan/4051fp/runs/dev-ab-v2-shard1/tasks/cccd42fe02636e24_B/result.json",
+      "sha256": "3fb349be2d7dddef1f8cc80c43638d65800f95eae2c76de84614eabb7b7e20af"
+    },
+    {
+      "path": "/mnt/data/ruan/4051fp/runs/dev-ab-v2-shard1/tasks/3e093327ac5e7584_A/events.jsonl",
+      "sha256": "379ba70d96b9efbd333a164ec8ea4a59a913df12d253abda7f550310ad93d79d"
+    },
+    {
+      "path": "/mnt/data/ruan/4051fp/runs/dev-ab-v2-shard1/tasks/3e093327ac5e7584_A/result.json",
+      "sha256": "49179e8ea2ba46de00204dcc5b8bba8f81edab6111a5cc990188f0daa76e0587"
+    },
+    {
+      "path": "/mnt/data/ruan/4051fp/runs/dev-ab-v2-shard1/tasks/3e093327ac5e7584_B/events.jsonl",
+      "sha256": "2021b25b9a4c565618cdeaeb204fc81eea9d5ee8b06c02b8cd8a3192ed39f3c0"
+    },
+    {
+      "path": "/mnt/data/ruan/4051fp/runs/dev-ab-v2-shard1/tasks/3e093327ac5e7584_B/result.json",
+      "sha256": "b6438a4c2a8a0afd87235712e91e173be2572b2cc973dcc20d0d8f34e92f20fd"
+    },
+    {
+      "path": "/mnt/data/ruan/4051fp/runs/dev-ab-v2-shard1/tasks/2ff44482be170dd8_A/events.jsonl",
+      "sha256": "93ae5b11e1ac4035c55768d9fd704178280d71fab1a2c58e411fcc035db345e0"
+    },
+    {
+      "path": "/mnt/data/ruan/4051fp/runs/dev-ab-v2-shard1/tasks/2ff44482be170dd8_A/result.json",
+      "sha256": "77a4ea609371cfab9ed87d4cf66099755daded7e02054887751438281078914c"
+    },
+    {
+      "path": "/mnt/data/ruan/4051fp/runs/dev-ab-v2-shard1/tasks/2ff44482be170dd8_B/events.jsonl",
+      "sha256": "e0f340510ce73795fc14986a1da40e8d32814f9ba29fefec021801d320368bb4"
+    },
+    {
+      "path": "/mnt/data/ruan/4051fp/runs/dev-ab-v2-shard1/tasks/2ff44482be170dd8_B/result.json",
+      "sha256": "d42114ca51df1700cafdb2c7f98f14efb231bd8cb3a05f35f00e3a0b1fc13772"
+    },
+    {
+      "path": "/mnt/data/ruan/4051fp/runs/dev-ab-v2-shard1/tasks/e7f5f58d4bbf0c1a_A/events.jsonl",
+      "sha256": "39f0fe8ce0a67045672d2a49532a3721948c0ad71aa728050c125808fcc5dbcf"
+    },
+    {
+      "path": "/mnt/data/ruan/4051fp/runs/dev-ab-v2-shard1/tasks/e7f5f58d4bbf0c1a_A/result.json",
+      "sha256": "afa2b1f9b2aacab248ef46c6dac7aa2c56d54ea725416fa6e812548169b15506"
+    },
+    {
+      "path": "/mnt/data/ruan/4051fp/runs/dev-ab-v2-shard1/tasks/e7f5f58d4bbf0c1a_B/events.jsonl",
+      "sha256": "4d70859faf5aa2df4d2992f994321f21fc81c9d47a8383d2a3d1fdd03e59ff95"
+    },
+    {
+      "path": "/mnt/data/ruan/4051fp/runs/dev-ab-v2-shard1/tasks/e7f5f58d4bbf0c1a_B/result.json",
+      "sha256": "5cf3a949591be9db62723ce0d4f05cc6b6150af0f6b054c94f46b52422a679c6"
+    }
+  ],
+  "checks": [
+    {
+      "check": "task_result_available",
+      "status": "pass",
+      "detail": "Completed result available",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "A"
+    },
+    {
+      "check": "result_identity",
+      "status": "pass",
+      "detail": "Result task/condition agrees with the expected roster",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "A"
+    },
+    {
+      "check": "event_task_isolation",
+      "status": "pass",
+      "detail": "Every event belongs to this task and condition",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "A"
+    },
+    {
+      "check": "initial_state_fingerprint",
+      "status": "pass",
+      "detail": "Fingerprint agrees with actual initial observation and task ID",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "memory_scope_and_transfer",
+      "status": "pass",
+      "detail": "Memory must be empty for A/first attempt, otherwise exactly this task's latest three committed reflections",
+      "expected_memory_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "actual_memory_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "actual_action_request_evidence",
+      "status": "pass",
+      "detail": "Actual action requests include rendered prompts and numeric seeds",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "action_request_coverage",
+      "status": "pass",
+      "detail": "Each observed environment action has a matching actual action request index",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "environment_action_limit",
+      "status": "pass",
+      "detail": "Observed 17 actual env_step calls in this execution; cap 30",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "environment_action_indexes",
+      "status": "pass",
+      "detail": "Actual env_step indexes are consecutive",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "stop_after_win",
+      "status": "skipped",
+      "detail": "No won=True observed in this execution",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "attempt_outcome_from_environment",
+      "status": "pass",
+      "detail": "attempt_end.success agrees with actual won signals",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "attempt_action_accounting",
+      "status": "pass",
+      "detail": "attempt_end.env_actions equals actual env_step count",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "initial_state_fingerprint",
+      "status": "pass",
+      "detail": "Fingerprint agrees with actual initial observation and task ID",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "reset_same_initial_state",
+      "status": "pass",
+      "detail": "Retry/restart initial state equals the first observed state",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "memory_scope_and_transfer",
+      "status": "pass",
+      "detail": "Memory must be empty for A/first attempt, otherwise exactly this task's latest three committed reflections",
+      "expected_memory_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "actual_memory_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "actual_action_request_evidence",
+      "status": "pass",
+      "detail": "Actual action requests include rendered prompts and numeric seeds",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "action_request_coverage",
+      "status": "pass",
+      "detail": "Each observed environment action has a matching actual action request index",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "environment_action_limit",
+      "status": "pass",
+      "detail": "Observed 17 actual env_step calls in this execution; cap 30",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "environment_action_indexes",
+      "status": "pass",
+      "detail": "Actual env_step indexes are consecutive",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "stop_after_win",
+      "status": "skipped",
+      "detail": "No won=True observed in this execution",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "attempt_outcome_from_environment",
+      "status": "pass",
+      "detail": "attempt_end.success agrees with actual won signals",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "attempt_action_accounting",
+      "status": "pass",
+      "detail": "attempt_end.env_actions equals actual env_step count",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "initial_state_fingerprint",
+      "status": "pass",
+      "detail": "Fingerprint agrees with actual initial observation and task ID",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "reset_same_initial_state",
+      "status": "pass",
+      "detail": "Retry/restart initial state equals the first observed state",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "memory_scope_and_transfer",
+      "status": "pass",
+      "detail": "Memory must be empty for A/first attempt, otherwise exactly this task's latest three committed reflections",
+      "expected_memory_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "actual_memory_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "actual_action_request_evidence",
+      "status": "pass",
+      "detail": "Actual action requests include rendered prompts and numeric seeds",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "action_request_coverage",
+      "status": "pass",
+      "detail": "Each observed environment action has a matching actual action request index",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "environment_action_limit",
+      "status": "pass",
+      "detail": "Observed 17 actual env_step calls in this execution; cap 30",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "environment_action_indexes",
+      "status": "pass",
+      "detail": "Actual env_step indexes are consecutive",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "stop_after_win",
+      "status": "skipped",
+      "detail": "No won=True observed in this execution",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "attempt_outcome_from_environment",
+      "status": "pass",
+      "detail": "attempt_end.success agrees with actual won signals",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "attempt_action_accounting",
+      "status": "pass",
+      "detail": "attempt_end.env_actions equals actual env_step count",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "result_attempt_evidence",
+      "status": "pass",
+      "detail": "Result attempt agrees with the latest completed logged execution",
+      "attempt_index": 1,
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "A"
+    },
+    {
+      "check": "result_attempt_evidence",
+      "status": "pass",
+      "detail": "Result attempt agrees with the latest completed logged execution",
+      "attempt_index": 2,
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "A"
+    },
+    {
+      "check": "result_attempt_evidence",
+      "status": "pass",
+      "detail": "Result attempt agrees with the latest completed logged execution",
+      "attempt_index": 3,
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "A"
+    },
+    {
+      "check": "result_final_outcome",
+      "status": "pass",
+      "detail": "Final success agrees with logged completed attempts",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "A"
+    },
+    {
+      "check": "result_first_attempt_outcome",
+      "status": "pass",
+      "detail": "First-attempt result agrees with logged completed attempt",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "A"
+    },
+    {
+      "check": "task_result_available",
+      "status": "pass",
+      "detail": "Completed result available",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "B"
+    },
+    {
+      "check": "result_identity",
+      "status": "pass",
+      "detail": "Result task/condition agrees with the expected roster",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "B"
+    },
+    {
+      "check": "event_task_isolation",
+      "status": "pass",
+      "detail": "Every event belongs to this task and condition",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "B"
+    },
+    {
+      "check": "initial_state_fingerprint",
+      "status": "pass",
+      "detail": "Fingerprint agrees with actual initial observation and task ID",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "memory_scope_and_transfer",
+      "status": "pass",
+      "detail": "Memory must be empty for A/first attempt, otherwise exactly this task's latest three committed reflections",
+      "expected_memory_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "actual_memory_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "actual_action_request_evidence",
+      "status": "pass",
+      "detail": "Actual action requests include rendered prompts and numeric seeds",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "action_request_coverage",
+      "status": "pass",
+      "detail": "Each observed environment action has a matching actual action request index",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "environment_action_limit",
+      "status": "pass",
+      "detail": "Observed 17 actual env_step calls in this execution; cap 30",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "environment_action_indexes",
+      "status": "pass",
+      "detail": "Actual env_step indexes are consecutive",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "stop_after_win",
+      "status": "skipped",
+      "detail": "No won=True observed in this execution",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "attempt_outcome_from_environment",
+      "status": "pass",
+      "detail": "attempt_end.success agrees with actual won signals",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "attempt_action_accounting",
+      "status": "pass",
+      "detail": "attempt_end.env_actions equals actual env_step count",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "reflection_provenance",
+      "status": "pass",
+      "detail": "Committed reflection is this failed attempt's actual model output",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "initial_state_fingerprint",
+      "status": "pass",
+      "detail": "Fingerprint agrees with actual initial observation and task ID",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "reset_same_initial_state",
+      "status": "pass",
+      "detail": "Retry/restart initial state equals the first observed state",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "memory_scope_and_transfer",
+      "status": "pass",
+      "detail": "Memory must be empty for A/first attempt, otherwise exactly this task's latest three committed reflections",
+      "expected_memory_sha256": "2856e9bc2d162b569c94e7acd450e08c3cc12f7cf9c3e1e5cae098cf45d1224c",
+      "actual_memory_sha256": "2856e9bc2d162b569c94e7acd450e08c3cc12f7cf9c3e1e5cae098cf45d1224c",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "actual_action_request_evidence",
+      "status": "pass",
+      "detail": "Actual action requests include rendered prompts and numeric seeds",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "action_request_coverage",
+      "status": "pass",
+      "detail": "Each observed environment action has a matching actual action request index",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "environment_action_limit",
+      "status": "pass",
+      "detail": "Observed 15 actual env_step calls in this execution; cap 30",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "environment_action_indexes",
+      "status": "pass",
+      "detail": "Actual env_step indexes are consecutive",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "memory_visible_to_model",
+      "status": "pass",
+      "detail": "Actual first action request includes each retained reflection after boundary-only str.strip(), matching the pinned EnvironmentHistory formatter; internal whitespace is unchanged",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "stop_after_win",
+      "status": "pass",
+      "detail": "No further environment actions or model generations after won=True",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "attempt_outcome_from_environment",
+      "status": "pass",
+      "detail": "attempt_end.success agrees with actual won signals",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "attempt_action_accounting",
+      "status": "pass",
+      "detail": "attempt_end.env_actions equals actual env_step count",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "result_attempt_evidence",
+      "status": "pass",
+      "detail": "Result attempt agrees with the latest completed logged execution",
+      "attempt_index": 1,
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "B"
+    },
+    {
+      "check": "result_attempt_evidence",
+      "status": "pass",
+      "detail": "Result attempt agrees with the latest completed logged execution",
+      "attempt_index": 2,
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "B"
+    },
+    {
+      "check": "result_final_outcome",
+      "status": "pass",
+      "detail": "Final success agrees with logged completed attempts",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "B"
+    },
+    {
+      "check": "result_first_attempt_outcome",
+      "status": "pass",
+      "detail": "First-attempt result agrees with logged completed attempt",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "condition": "B"
+    },
+    {
+      "check": "paired_first_initial_state",
+      "status": "pass",
+      "detail": "Actual attempt-start values match",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "conditions": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "check": "paired_first_seed",
+      "status": "pass",
+      "detail": "Actual attempt-start values match",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "conditions": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "check": "paired_first_action_sequence",
+      "status": "pass",
+      "detail": "Compare actual environment-step sequences; partial runs compare observed prefixes only",
+      "left_count": 17,
+      "right_count": 17,
+      "left_sha256": "c785ab5d822d7abdbb7db100357011fd8344348d9ec00133225e1ed6e5edf2a8",
+      "right_sha256": "c785ab5d822d7abdbb7db100357011fd8344348d9ec00133225e1ed6e5edf2a8",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "conditions": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "check": "paired_first_won_sequence",
+      "status": "pass",
+      "detail": "Compare actual environment-step sequences; partial runs compare observed prefixes only",
+      "left_count": 17,
+      "right_count": 17,
+      "left_sha256": "2af7587c0520f81c1b2032fb5f04f01fb9ce6b11dbb8193512a76c59dbc8dc05",
+      "right_sha256": "2af7587c0520f81c1b2032fb5f04f01fb9ce6b11dbb8193512a76c59dbc8dc05",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "conditions": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "check": "paired_first_model_request_rendered_prompt",
+      "status": "pass",
+      "detail": "Compare actual action model_request values, not just declared configuration",
+      "left_count": 17,
+      "right_count": 17,
+      "first_mismatch_request_index": null,
+      "left_sha256": "7cd16bf4735aa4e9af4e89ac7d9e633b815b064257223b0306bfbb7f1ca89c06",
+      "right_sha256": "7cd16bf4735aa4e9af4e89ac7d9e633b815b064257223b0306bfbb7f1ca89c06",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "conditions": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "check": "paired_first_model_request_seed",
+      "status": "pass",
+      "detail": "Compare actual action model_request values, not just declared configuration",
+      "left_count": 17,
+      "right_count": 17,
+      "first_mismatch_request_index": null,
+      "left_sha256": "433916151d8e7b4ff17864424709100579eb98557dc1e6cb1b62d47d900fe3ef",
+      "right_sha256": "433916151d8e7b4ff17864424709100579eb98557dc1e6cb1b62d47d900fe3ef",
+      "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+      "conditions": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "check": "task_result_available",
+      "status": "pass",
+      "detail": "Completed result available",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "A"
+    },
+    {
+      "check": "result_identity",
+      "status": "pass",
+      "detail": "Result task/condition agrees with the expected roster",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "A"
+    },
+    {
+      "check": "event_task_isolation",
+      "status": "pass",
+      "detail": "Every event belongs to this task and condition",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "A"
+    },
+    {
+      "check": "initial_state_fingerprint",
+      "status": "pass",
+      "detail": "Fingerprint agrees with actual initial observation and task ID",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "memory_scope_and_transfer",
+      "status": "pass",
+      "detail": "Memory must be empty for A/first attempt, otherwise exactly this task's latest three committed reflections",
+      "expected_memory_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "actual_memory_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "actual_action_request_evidence",
+      "status": "pass",
+      "detail": "Actual action requests include rendered prompts and numeric seeds",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "action_request_coverage",
+      "status": "pass",
+      "detail": "Each observed environment action has a matching actual action request index",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "environment_action_limit",
+      "status": "pass",
+      "detail": "Observed 9 actual env_step calls in this execution; cap 30",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "environment_action_indexes",
+      "status": "pass",
+      "detail": "Actual env_step indexes are consecutive",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "stop_after_win",
+      "status": "skipped",
+      "detail": "No won=True observed in this execution",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "attempt_outcome_from_environment",
+      "status": "pass",
+      "detail": "attempt_end.success agrees with actual won signals",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "attempt_action_accounting",
+      "status": "pass",
+      "detail": "attempt_end.env_actions equals actual env_step count",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "initial_state_fingerprint",
+      "status": "pass",
+      "detail": "Fingerprint agrees with actual initial observation and task ID",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "reset_same_initial_state",
+      "status": "pass",
+      "detail": "Retry/restart initial state equals the first observed state",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "memory_scope_and_transfer",
+      "status": "pass",
+      "detail": "Memory must be empty for A/first attempt, otherwise exactly this task's latest three committed reflections",
+      "expected_memory_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "actual_memory_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "actual_action_request_evidence",
+      "status": "pass",
+      "detail": "Actual action requests include rendered prompts and numeric seeds",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "action_request_coverage",
+      "status": "pass",
+      "detail": "Each observed environment action has a matching actual action request index",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "environment_action_limit",
+      "status": "pass",
+      "detail": "Observed 9 actual env_step calls in this execution; cap 30",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "environment_action_indexes",
+      "status": "pass",
+      "detail": "Actual env_step indexes are consecutive",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "stop_after_win",
+      "status": "skipped",
+      "detail": "No won=True observed in this execution",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "attempt_outcome_from_environment",
+      "status": "pass",
+      "detail": "attempt_end.success agrees with actual won signals",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "attempt_action_accounting",
+      "status": "pass",
+      "detail": "attempt_end.env_actions equals actual env_step count",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "initial_state_fingerprint",
+      "status": "pass",
+      "detail": "Fingerprint agrees with actual initial observation and task ID",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "reset_same_initial_state",
+      "status": "pass",
+      "detail": "Retry/restart initial state equals the first observed state",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "memory_scope_and_transfer",
+      "status": "pass",
+      "detail": "Memory must be empty for A/first attempt, otherwise exactly this task's latest three committed reflections",
+      "expected_memory_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "actual_memory_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "actual_action_request_evidence",
+      "status": "pass",
+      "detail": "Actual action requests include rendered prompts and numeric seeds",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "action_request_coverage",
+      "status": "pass",
+      "detail": "Each observed environment action has a matching actual action request index",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "environment_action_limit",
+      "status": "pass",
+      "detail": "Observed 9 actual env_step calls in this execution; cap 30",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "environment_action_indexes",
+      "status": "pass",
+      "detail": "Actual env_step indexes are consecutive",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "stop_after_win",
+      "status": "skipped",
+      "detail": "No won=True observed in this execution",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "attempt_outcome_from_environment",
+      "status": "pass",
+      "detail": "attempt_end.success agrees with actual won signals",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "attempt_action_accounting",
+      "status": "pass",
+      "detail": "attempt_end.env_actions equals actual env_step count",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "result_attempt_evidence",
+      "status": "pass",
+      "detail": "Result attempt agrees with the latest completed logged execution",
+      "attempt_index": 1,
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "A"
+    },
+    {
+      "check": "result_attempt_evidence",
+      "status": "pass",
+      "detail": "Result attempt agrees with the latest completed logged execution",
+      "attempt_index": 2,
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "A"
+    },
+    {
+      "check": "result_attempt_evidence",
+      "status": "pass",
+      "detail": "Result attempt agrees with the latest completed logged execution",
+      "attempt_index": 3,
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "A"
+    },
+    {
+      "check": "result_final_outcome",
+      "status": "pass",
+      "detail": "Final success agrees with logged completed attempts",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "A"
+    },
+    {
+      "check": "result_first_attempt_outcome",
+      "status": "pass",
+      "detail": "First-attempt result agrees with logged completed attempt",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "A"
+    },
+    {
+      "check": "task_result_available",
+      "status": "pass",
+      "detail": "Completed result available",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B"
+    },
+    {
+      "check": "result_identity",
+      "status": "pass",
+      "detail": "Result task/condition agrees with the expected roster",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B"
+    },
+    {
+      "check": "event_task_isolation",
+      "status": "pass",
+      "detail": "Every event belongs to this task and condition",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B"
+    },
+    {
+      "check": "initial_state_fingerprint",
+      "status": "pass",
+      "detail": "Fingerprint agrees with actual initial observation and task ID",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "memory_scope_and_transfer",
+      "status": "pass",
+      "detail": "Memory must be empty for A/first attempt, otherwise exactly this task's latest three committed reflections",
+      "expected_memory_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "actual_memory_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "actual_action_request_evidence",
+      "status": "pass",
+      "detail": "Actual action requests include rendered prompts and numeric seeds",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "action_request_coverage",
+      "status": "pass",
+      "detail": "Each observed environment action has a matching actual action request index",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "environment_action_limit",
+      "status": "pass",
+      "detail": "Observed 9 actual env_step calls in this execution; cap 30",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "environment_action_indexes",
+      "status": "pass",
+      "detail": "Actual env_step indexes are consecutive",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "stop_after_win",
+      "status": "skipped",
+      "detail": "No won=True observed in this execution",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "attempt_outcome_from_environment",
+      "status": "pass",
+      "detail": "attempt_end.success agrees with actual won signals",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "attempt_action_accounting",
+      "status": "pass",
+      "detail": "attempt_end.env_actions equals actual env_step count",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "reflection_provenance",
+      "status": "pass",
+      "detail": "Committed reflection is this failed attempt's actual model output",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "initial_state_fingerprint",
+      "status": "pass",
+      "detail": "Fingerprint agrees with actual initial observation and task ID",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "reset_same_initial_state",
+      "status": "pass",
+      "detail": "Retry/restart initial state equals the first observed state",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "memory_scope_and_transfer",
+      "status": "pass",
+      "detail": "Memory must be empty for A/first attempt, otherwise exactly this task's latest three committed reflections",
+      "expected_memory_sha256": "8a07763bbf915dc0d94ab2408c3ead493bfa122856d284cb832f6bc94f8e9065",
+      "actual_memory_sha256": "8a07763bbf915dc0d94ab2408c3ead493bfa122856d284cb832f6bc94f8e9065",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "actual_action_request_evidence",
+      "status": "pass",
+      "detail": "Actual action requests include rendered prompts and numeric seeds",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "action_request_coverage",
+      "status": "pass",
+      "detail": "Each observed environment action has a matching actual action request index",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "environment_action_limit",
+      "status": "pass",
+      "detail": "Observed 13 actual env_step calls in this execution; cap 30",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "environment_action_indexes",
+      "status": "pass",
+      "detail": "Actual env_step indexes are consecutive",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "memory_visible_to_model",
+      "status": "pass",
+      "detail": "Actual first action request includes each retained reflection after boundary-only str.strip(), matching the pinned EnvironmentHistory formatter; internal whitespace is unchanged",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "stop_after_win",
+      "status": "skipped",
+      "detail": "No won=True observed in this execution",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "attempt_outcome_from_environment",
+      "status": "pass",
+      "detail": "attempt_end.success agrees with actual won signals",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "attempt_action_accounting",
+      "status": "pass",
+      "detail": "attempt_end.env_actions equals actual env_step count",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "reflection_provenance",
+      "status": "pass",
+      "detail": "Committed reflection is this failed attempt's actual model output",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "initial_state_fingerprint",
+      "status": "pass",
+      "detail": "Fingerprint agrees with actual initial observation and task ID",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "reset_same_initial_state",
+      "status": "pass",
+      "detail": "Retry/restart initial state equals the first observed state",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "memory_scope_and_transfer",
+      "status": "pass",
+      "detail": "Memory must be empty for A/first attempt, otherwise exactly this task's latest three committed reflections",
+      "expected_memory_sha256": "0a459be79cbe5d2b9d5ab994c61092ef4adf09f25edc95cd7f7b0ad8f9aef60e",
+      "actual_memory_sha256": "0a459be79cbe5d2b9d5ab994c61092ef4adf09f25edc95cd7f7b0ad8f9aef60e",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "actual_action_request_evidence",
+      "status": "pass",
+      "detail": "Actual action requests include rendered prompts and numeric seeds",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "action_request_coverage",
+      "status": "pass",
+      "detail": "Each observed environment action has a matching actual action request index",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "environment_action_limit",
+      "status": "pass",
+      "detail": "Observed 9 actual env_step calls in this execution; cap 30",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "environment_action_indexes",
+      "status": "pass",
+      "detail": "Actual env_step indexes are consecutive",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "memory_visible_to_model",
+      "status": "pass",
+      "detail": "Actual first action request includes each retained reflection after boundary-only str.strip(), matching the pinned EnvironmentHistory formatter; internal whitespace is unchanged",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "stop_after_win",
+      "status": "skipped",
+      "detail": "No won=True observed in this execution",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "attempt_outcome_from_environment",
+      "status": "pass",
+      "detail": "attempt_end.success agrees with actual won signals",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "attempt_action_accounting",
+      "status": "pass",
+      "detail": "attempt_end.env_actions equals actual env_step count",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "result_attempt_evidence",
+      "status": "pass",
+      "detail": "Result attempt agrees with the latest completed logged execution",
+      "attempt_index": 1,
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B"
+    },
+    {
+      "check": "result_attempt_evidence",
+      "status": "pass",
+      "detail": "Result attempt agrees with the latest completed logged execution",
+      "attempt_index": 2,
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B"
+    },
+    {
+      "check": "result_attempt_evidence",
+      "status": "pass",
+      "detail": "Result attempt agrees with the latest completed logged execution",
+      "attempt_index": 3,
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B"
+    },
+    {
+      "check": "result_final_outcome",
+      "status": "pass",
+      "detail": "Final success agrees with logged completed attempts",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B"
+    },
+    {
+      "check": "result_first_attempt_outcome",
+      "status": "pass",
+      "detail": "First-attempt result agrees with logged completed attempt",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "condition": "B"
+    },
+    {
+      "check": "paired_first_initial_state",
+      "status": "pass",
+      "detail": "Actual attempt-start values match",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "conditions": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "check": "paired_first_seed",
+      "status": "pass",
+      "detail": "Actual attempt-start values match",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "conditions": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "check": "paired_first_action_sequence",
+      "status": "pass",
+      "detail": "Compare actual environment-step sequences; partial runs compare observed prefixes only",
+      "left_count": 9,
+      "right_count": 9,
+      "left_sha256": "df809bdee681925f3417aef7e2e1dd0df5fe558055b74e2ba442615f49df7fda",
+      "right_sha256": "df809bdee681925f3417aef7e2e1dd0df5fe558055b74e2ba442615f49df7fda",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "conditions": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "check": "paired_first_won_sequence",
+      "status": "pass",
+      "detail": "Compare actual environment-step sequences; partial runs compare observed prefixes only",
+      "left_count": 9,
+      "right_count": 9,
+      "left_sha256": "decfba4768a369e2c80ae47547d9ceae22d4638748c741d8325c38c79913ad73",
+      "right_sha256": "decfba4768a369e2c80ae47547d9ceae22d4638748c741d8325c38c79913ad73",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "conditions": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "check": "paired_first_model_request_rendered_prompt",
+      "status": "pass",
+      "detail": "Compare actual action model_request values, not just declared configuration",
+      "left_count": 9,
+      "right_count": 9,
+      "first_mismatch_request_index": null,
+      "left_sha256": "02e5099182d6452d94263c857c210d2c09314da36752579b0e4731ee316796eb",
+      "right_sha256": "02e5099182d6452d94263c857c210d2c09314da36752579b0e4731ee316796eb",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "conditions": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "check": "paired_first_model_request_seed",
+      "status": "pass",
+      "detail": "Compare actual action model_request values, not just declared configuration",
+      "left_count": 9,
+      "right_count": 9,
+      "first_mismatch_request_index": null,
+      "left_sha256": "7c288e7d1ff83232c4a178d8d09ca9b0f17616fa79d21225d6f71730694ae663",
+      "right_sha256": "7c288e7d1ff83232c4a178d8d09ca9b0f17616fa79d21225d6f71730694ae663",
+      "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+      "conditions": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "check": "task_result_available",
+      "status": "pass",
+      "detail": "Completed result available",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "A"
+    },
+    {
+      "check": "result_identity",
+      "status": "pass",
+      "detail": "Result task/condition agrees with the expected roster",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "A"
+    },
+    {
+      "check": "event_task_isolation",
+      "status": "pass",
+      "detail": "Every event belongs to this task and condition",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "A"
+    },
+    {
+      "check": "initial_state_fingerprint",
+      "status": "pass",
+      "detail": "Fingerprint agrees with actual initial observation and task ID",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "memory_scope_and_transfer",
+      "status": "pass",
+      "detail": "Memory must be empty for A/first attempt, otherwise exactly this task's latest three committed reflections",
+      "expected_memory_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "actual_memory_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "actual_action_request_evidence",
+      "status": "pass",
+      "detail": "Actual action requests include rendered prompts and numeric seeds",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "action_request_coverage",
+      "status": "pass",
+      "detail": "Each observed environment action has a matching actual action request index",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "environment_action_limit",
+      "status": "pass",
+      "detail": "Observed 30 actual env_step calls in this execution; cap 30",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "environment_action_indexes",
+      "status": "pass",
+      "detail": "Actual env_step indexes are consecutive",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "stop_after_win",
+      "status": "skipped",
+      "detail": "No won=True observed in this execution",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "attempt_outcome_from_environment",
+      "status": "pass",
+      "detail": "attempt_end.success agrees with actual won signals",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "attempt_action_accounting",
+      "status": "pass",
+      "detail": "attempt_end.env_actions equals actual env_step count",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "initial_state_fingerprint",
+      "status": "pass",
+      "detail": "Fingerprint agrees with actual initial observation and task ID",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "reset_same_initial_state",
+      "status": "pass",
+      "detail": "Retry/restart initial state equals the first observed state",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "memory_scope_and_transfer",
+      "status": "pass",
+      "detail": "Memory must be empty for A/first attempt, otherwise exactly this task's latest three committed reflections",
+      "expected_memory_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "actual_memory_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "actual_action_request_evidence",
+      "status": "pass",
+      "detail": "Actual action requests include rendered prompts and numeric seeds",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "action_request_coverage",
+      "status": "pass",
+      "detail": "Each observed environment action has a matching actual action request index",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "environment_action_limit",
+      "status": "pass",
+      "detail": "Observed 30 actual env_step calls in this execution; cap 30",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "environment_action_indexes",
+      "status": "pass",
+      "detail": "Actual env_step indexes are consecutive",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "stop_after_win",
+      "status": "skipped",
+      "detail": "No won=True observed in this execution",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "attempt_outcome_from_environment",
+      "status": "pass",
+      "detail": "attempt_end.success agrees with actual won signals",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "attempt_action_accounting",
+      "status": "pass",
+      "detail": "attempt_end.env_actions equals actual env_step count",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "initial_state_fingerprint",
+      "status": "pass",
+      "detail": "Fingerprint agrees with actual initial observation and task ID",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "reset_same_initial_state",
+      "status": "pass",
+      "detail": "Retry/restart initial state equals the first observed state",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "memory_scope_and_transfer",
+      "status": "pass",
+      "detail": "Memory must be empty for A/first attempt, otherwise exactly this task's latest three committed reflections",
+      "expected_memory_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "actual_memory_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "actual_action_request_evidence",
+      "status": "pass",
+      "detail": "Actual action requests include rendered prompts and numeric seeds",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "action_request_coverage",
+      "status": "pass",
+      "detail": "Each observed environment action has a matching actual action request index",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "environment_action_limit",
+      "status": "pass",
+      "detail": "Observed 30 actual env_step calls in this execution; cap 30",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "environment_action_indexes",
+      "status": "pass",
+      "detail": "Actual env_step indexes are consecutive",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "stop_after_win",
+      "status": "skipped",
+      "detail": "No won=True observed in this execution",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "attempt_outcome_from_environment",
+      "status": "pass",
+      "detail": "attempt_end.success agrees with actual won signals",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "attempt_action_accounting",
+      "status": "pass",
+      "detail": "attempt_end.env_actions equals actual env_step count",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "result_attempt_evidence",
+      "status": "pass",
+      "detail": "Result attempt agrees with the latest completed logged execution",
+      "attempt_index": 1,
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "A"
+    },
+    {
+      "check": "result_attempt_evidence",
+      "status": "pass",
+      "detail": "Result attempt agrees with the latest completed logged execution",
+      "attempt_index": 2,
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "A"
+    },
+    {
+      "check": "result_attempt_evidence",
+      "status": "pass",
+      "detail": "Result attempt agrees with the latest completed logged execution",
+      "attempt_index": 3,
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "A"
+    },
+    {
+      "check": "result_final_outcome",
+      "status": "pass",
+      "detail": "Final success agrees with logged completed attempts",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "A"
+    },
+    {
+      "check": "result_first_attempt_outcome",
+      "status": "pass",
+      "detail": "First-attempt result agrees with logged completed attempt",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "A"
+    },
+    {
+      "check": "task_result_available",
+      "status": "pass",
+      "detail": "Completed result available",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B"
+    },
+    {
+      "check": "result_identity",
+      "status": "pass",
+      "detail": "Result task/condition agrees with the expected roster",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B"
+    },
+    {
+      "check": "event_task_isolation",
+      "status": "pass",
+      "detail": "Every event belongs to this task and condition",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B"
+    },
+    {
+      "check": "initial_state_fingerprint",
+      "status": "pass",
+      "detail": "Fingerprint agrees with actual initial observation and task ID",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "memory_scope_and_transfer",
+      "status": "pass",
+      "detail": "Memory must be empty for A/first attempt, otherwise exactly this task's latest three committed reflections",
+      "expected_memory_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "actual_memory_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "actual_action_request_evidence",
+      "status": "pass",
+      "detail": "Actual action requests include rendered prompts and numeric seeds",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "action_request_coverage",
+      "status": "pass",
+      "detail": "Each observed environment action has a matching actual action request index",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "environment_action_limit",
+      "status": "pass",
+      "detail": "Observed 30 actual env_step calls in this execution; cap 30",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "environment_action_indexes",
+      "status": "pass",
+      "detail": "Actual env_step indexes are consecutive",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "stop_after_win",
+      "status": "skipped",
+      "detail": "No won=True observed in this execution",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "attempt_outcome_from_environment",
+      "status": "pass",
+      "detail": "attempt_end.success agrees with actual won signals",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "attempt_action_accounting",
+      "status": "pass",
+      "detail": "attempt_end.env_actions equals actual env_step count",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "reflection_provenance",
+      "status": "pass",
+      "detail": "Committed reflection is this failed attempt's actual model output",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "initial_state_fingerprint",
+      "status": "pass",
+      "detail": "Fingerprint agrees with actual initial observation and task ID",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "reset_same_initial_state",
+      "status": "pass",
+      "detail": "Retry/restart initial state equals the first observed state",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "memory_scope_and_transfer",
+      "status": "pass",
+      "detail": "Memory must be empty for A/first attempt, otherwise exactly this task's latest three committed reflections",
+      "expected_memory_sha256": "b29bcc4df7389a04951b5ee3ead8ad13b81952b8d927dc815c218d8aee029b50",
+      "actual_memory_sha256": "b29bcc4df7389a04951b5ee3ead8ad13b81952b8d927dc815c218d8aee029b50",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "actual_action_request_evidence",
+      "status": "pass",
+      "detail": "Actual action requests include rendered prompts and numeric seeds",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "action_request_coverage",
+      "status": "pass",
+      "detail": "Each observed environment action has a matching actual action request index",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "environment_action_limit",
+      "status": "pass",
+      "detail": "Observed 21 actual env_step calls in this execution; cap 30",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "environment_action_indexes",
+      "status": "pass",
+      "detail": "Actual env_step indexes are consecutive",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "memory_visible_to_model",
+      "status": "pass",
+      "detail": "Actual first action request includes each retained reflection after boundary-only str.strip(), matching the pinned EnvironmentHistory formatter; internal whitespace is unchanged",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "stop_after_win",
+      "status": "skipped",
+      "detail": "No won=True observed in this execution",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "attempt_outcome_from_environment",
+      "status": "pass",
+      "detail": "attempt_end.success agrees with actual won signals",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "attempt_action_accounting",
+      "status": "pass",
+      "detail": "attempt_end.env_actions equals actual env_step count",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "reflection_provenance",
+      "status": "pass",
+      "detail": "Committed reflection is this failed attempt's actual model output",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "initial_state_fingerprint",
+      "status": "pass",
+      "detail": "Fingerprint agrees with actual initial observation and task ID",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "reset_same_initial_state",
+      "status": "pass",
+      "detail": "Retry/restart initial state equals the first observed state",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "memory_scope_and_transfer",
+      "status": "pass",
+      "detail": "Memory must be empty for A/first attempt, otherwise exactly this task's latest three committed reflections",
+      "expected_memory_sha256": "443dbcd5e88a8d2401a7062f2c3003f697d7cc813608c10f9f842eb37c375918",
+      "actual_memory_sha256": "443dbcd5e88a8d2401a7062f2c3003f697d7cc813608c10f9f842eb37c375918",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "actual_action_request_evidence",
+      "status": "pass",
+      "detail": "Actual action requests include rendered prompts and numeric seeds",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "action_request_coverage",
+      "status": "pass",
+      "detail": "Each observed environment action has a matching actual action request index",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "environment_action_limit",
+      "status": "pass",
+      "detail": "Observed 30 actual env_step calls in this execution; cap 30",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "environment_action_indexes",
+      "status": "pass",
+      "detail": "Actual env_step indexes are consecutive",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "memory_visible_to_model",
+      "status": "pass",
+      "detail": "Actual first action request includes each retained reflection after boundary-only str.strip(), matching the pinned EnvironmentHistory formatter; internal whitespace is unchanged",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "stop_after_win",
+      "status": "skipped",
+      "detail": "No won=True observed in this execution",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "attempt_outcome_from_environment",
+      "status": "pass",
+      "detail": "attempt_end.success agrees with actual won signals",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "attempt_action_accounting",
+      "status": "pass",
+      "detail": "attempt_end.env_actions equals actual env_step count",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "result_attempt_evidence",
+      "status": "pass",
+      "detail": "Result attempt agrees with the latest completed logged execution",
+      "attempt_index": 1,
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B"
+    },
+    {
+      "check": "result_attempt_evidence",
+      "status": "pass",
+      "detail": "Result attempt agrees with the latest completed logged execution",
+      "attempt_index": 2,
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B"
+    },
+    {
+      "check": "result_attempt_evidence",
+      "status": "pass",
+      "detail": "Result attempt agrees with the latest completed logged execution",
+      "attempt_index": 3,
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B"
+    },
+    {
+      "check": "result_final_outcome",
+      "status": "pass",
+      "detail": "Final success agrees with logged completed attempts",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B"
+    },
+    {
+      "check": "result_first_attempt_outcome",
+      "status": "pass",
+      "detail": "First-attempt result agrees with logged completed attempt",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "condition": "B"
+    },
+    {
+      "check": "paired_first_initial_state",
+      "status": "pass",
+      "detail": "Actual attempt-start values match",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "conditions": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "check": "paired_first_seed",
+      "status": "pass",
+      "detail": "Actual attempt-start values match",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "conditions": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "check": "paired_first_action_sequence",
+      "status": "pass",
+      "detail": "Compare actual environment-step sequences; partial runs compare observed prefixes only",
+      "left_count": 30,
+      "right_count": 30,
+      "left_sha256": "ad311eea4c7c6a1cc0f2bc834149add3a4d716e214aedd85f8b11d03a6741862",
+      "right_sha256": "ad311eea4c7c6a1cc0f2bc834149add3a4d716e214aedd85f8b11d03a6741862",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "conditions": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "check": "paired_first_won_sequence",
+      "status": "pass",
+      "detail": "Compare actual environment-step sequences; partial runs compare observed prefixes only",
+      "left_count": 30,
+      "right_count": 30,
+      "left_sha256": "37006e0616ff98827856befa22c5b9b4e82e6aec00327c1481de81c7597870a0",
+      "right_sha256": "37006e0616ff98827856befa22c5b9b4e82e6aec00327c1481de81c7597870a0",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "conditions": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "check": "paired_first_model_request_rendered_prompt",
+      "status": "pass",
+      "detail": "Compare actual action model_request values, not just declared configuration",
+      "left_count": 30,
+      "right_count": 30,
+      "first_mismatch_request_index": null,
+      "left_sha256": "3642d5444a30d0b18cbf8c7e1211bdf56a8db8acb52f4ef65f2296127f211b69",
+      "right_sha256": "3642d5444a30d0b18cbf8c7e1211bdf56a8db8acb52f4ef65f2296127f211b69",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "conditions": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "check": "paired_first_model_request_seed",
+      "status": "pass",
+      "detail": "Compare actual action model_request values, not just declared configuration",
+      "left_count": 30,
+      "right_count": 30,
+      "first_mismatch_request_index": null,
+      "left_sha256": "58fbeba53acd685b8396d8b3d7f071d00ac54de6fb504cb5fc44cdac05e419a3",
+      "right_sha256": "58fbeba53acd685b8396d8b3d7f071d00ac54de6fb504cb5fc44cdac05e419a3",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+      "conditions": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "check": "task_result_available",
+      "status": "pass",
+      "detail": "Completed result available",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Plate-None-CounterTop-10/trial_T20190908_213356_017769/game.tw-pddl",
+      "condition": "A"
+    },
+    {
+      "check": "result_identity",
+      "status": "pass",
+      "detail": "Result task/condition agrees with the expected roster",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Plate-None-CounterTop-10/trial_T20190908_213356_017769/game.tw-pddl",
+      "condition": "A"
+    },
+    {
+      "check": "event_task_isolation",
+      "status": "pass",
+      "detail": "Every event belongs to this task and condition",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Plate-None-CounterTop-10/trial_T20190908_213356_017769/game.tw-pddl",
+      "condition": "A"
+    },
+    {
+      "check": "initial_state_fingerprint",
+      "status": "pass",
+      "detail": "Fingerprint agrees with actual initial observation and task ID",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Plate-None-CounterTop-10/trial_T20190908_213356_017769/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "memory_scope_and_transfer",
+      "status": "pass",
+      "detail": "Memory must be empty for A/first attempt, otherwise exactly this task's latest three committed reflections",
+      "expected_memory_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "actual_memory_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Plate-None-CounterTop-10/trial_T20190908_213356_017769/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "actual_action_request_evidence",
+      "status": "pass",
+      "detail": "Actual action requests include rendered prompts and numeric seeds",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Plate-None-CounterTop-10/trial_T20190908_213356_017769/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "action_request_coverage",
+      "status": "pass",
+      "detail": "Each observed environment action has a matching actual action request index",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Plate-None-CounterTop-10/trial_T20190908_213356_017769/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "environment_action_limit",
+      "status": "pass",
+      "detail": "Observed 15 actual env_step calls in this execution; cap 30",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Plate-None-CounterTop-10/trial_T20190908_213356_017769/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "environment_action_indexes",
+      "status": "pass",
+      "detail": "Actual env_step indexes are consecutive",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Plate-None-CounterTop-10/trial_T20190908_213356_017769/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "stop_after_win",
+      "status": "pass",
+      "detail": "No further environment actions or model generations after won=True",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Plate-None-CounterTop-10/trial_T20190908_213356_017769/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "attempt_outcome_from_environment",
+      "status": "pass",
+      "detail": "attempt_end.success agrees with actual won signals",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Plate-None-CounterTop-10/trial_T20190908_213356_017769/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "attempt_action_accounting",
+      "status": "pass",
+      "detail": "attempt_end.env_actions equals actual env_step count",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Plate-None-CounterTop-10/trial_T20190908_213356_017769/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "result_attempt_evidence",
+      "status": "pass",
+      "detail": "Result attempt agrees with the latest completed logged execution",
+      "attempt_index": 1,
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Plate-None-CounterTop-10/trial_T20190908_213356_017769/game.tw-pddl",
+      "condition": "A"
+    },
+    {
+      "check": "result_final_outcome",
+      "status": "pass",
+      "detail": "Final success agrees with logged completed attempts",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Plate-None-CounterTop-10/trial_T20190908_213356_017769/game.tw-pddl",
+      "condition": "A"
+    },
+    {
+      "check": "result_first_attempt_outcome",
+      "status": "pass",
+      "detail": "First-attempt result agrees with logged completed attempt",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Plate-None-CounterTop-10/trial_T20190908_213356_017769/game.tw-pddl",
+      "condition": "A"
+    },
+    {
+      "check": "task_result_available",
+      "status": "pass",
+      "detail": "Completed result available",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Plate-None-CounterTop-10/trial_T20190908_213356_017769/game.tw-pddl",
+      "condition": "B"
+    },
+    {
+      "check": "result_identity",
+      "status": "pass",
+      "detail": "Result task/condition agrees with the expected roster",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Plate-None-CounterTop-10/trial_T20190908_213356_017769/game.tw-pddl",
+      "condition": "B"
+    },
+    {
+      "check": "event_task_isolation",
+      "status": "pass",
+      "detail": "Every event belongs to this task and condition",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Plate-None-CounterTop-10/trial_T20190908_213356_017769/game.tw-pddl",
+      "condition": "B"
+    },
+    {
+      "check": "initial_state_fingerprint",
+      "status": "pass",
+      "detail": "Fingerprint agrees with actual initial observation and task ID",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Plate-None-CounterTop-10/trial_T20190908_213356_017769/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "memory_scope_and_transfer",
+      "status": "pass",
+      "detail": "Memory must be empty for A/first attempt, otherwise exactly this task's latest three committed reflections",
+      "expected_memory_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "actual_memory_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Plate-None-CounterTop-10/trial_T20190908_213356_017769/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "actual_action_request_evidence",
+      "status": "pass",
+      "detail": "Actual action requests include rendered prompts and numeric seeds",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Plate-None-CounterTop-10/trial_T20190908_213356_017769/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "action_request_coverage",
+      "status": "pass",
+      "detail": "Each observed environment action has a matching actual action request index",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Plate-None-CounterTop-10/trial_T20190908_213356_017769/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "environment_action_limit",
+      "status": "pass",
+      "detail": "Observed 15 actual env_step calls in this execution; cap 30",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Plate-None-CounterTop-10/trial_T20190908_213356_017769/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "environment_action_indexes",
+      "status": "pass",
+      "detail": "Actual env_step indexes are consecutive",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Plate-None-CounterTop-10/trial_T20190908_213356_017769/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "stop_after_win",
+      "status": "pass",
+      "detail": "No further environment actions or model generations after won=True",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Plate-None-CounterTop-10/trial_T20190908_213356_017769/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "attempt_outcome_from_environment",
+      "status": "pass",
+      "detail": "attempt_end.success agrees with actual won signals",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Plate-None-CounterTop-10/trial_T20190908_213356_017769/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "attempt_action_accounting",
+      "status": "pass",
+      "detail": "attempt_end.env_actions equals actual env_step count",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Plate-None-CounterTop-10/trial_T20190908_213356_017769/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "result_attempt_evidence",
+      "status": "pass",
+      "detail": "Result attempt agrees with the latest completed logged execution",
+      "attempt_index": 1,
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Plate-None-CounterTop-10/trial_T20190908_213356_017769/game.tw-pddl",
+      "condition": "B"
+    },
+    {
+      "check": "result_final_outcome",
+      "status": "pass",
+      "detail": "Final success agrees with logged completed attempts",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Plate-None-CounterTop-10/trial_T20190908_213356_017769/game.tw-pddl",
+      "condition": "B"
+    },
+    {
+      "check": "result_first_attempt_outcome",
+      "status": "pass",
+      "detail": "First-attempt result agrees with logged completed attempt",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Plate-None-CounterTop-10/trial_T20190908_213356_017769/game.tw-pddl",
+      "condition": "B"
+    },
+    {
+      "check": "paired_first_initial_state",
+      "status": "pass",
+      "detail": "Actual attempt-start values match",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Plate-None-CounterTop-10/trial_T20190908_213356_017769/game.tw-pddl",
+      "conditions": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "check": "paired_first_seed",
+      "status": "pass",
+      "detail": "Actual attempt-start values match",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Plate-None-CounterTop-10/trial_T20190908_213356_017769/game.tw-pddl",
+      "conditions": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "check": "paired_first_action_sequence",
+      "status": "pass",
+      "detail": "Compare actual environment-step sequences; partial runs compare observed prefixes only",
+      "left_count": 15,
+      "right_count": 15,
+      "left_sha256": "ce3c146c29c6c29b5e34f061ea654ba7bee93495c1a34b08cde8b58e614497cb",
+      "right_sha256": "ce3c146c29c6c29b5e34f061ea654ba7bee93495c1a34b08cde8b58e614497cb",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Plate-None-CounterTop-10/trial_T20190908_213356_017769/game.tw-pddl",
+      "conditions": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "check": "paired_first_won_sequence",
+      "status": "pass",
+      "detail": "Compare actual environment-step sequences; partial runs compare observed prefixes only",
+      "left_count": 15,
+      "right_count": 15,
+      "left_sha256": "e400163e289bf911e1af2584f6845344a764124ad3eb8f20caf1b06039948763",
+      "right_sha256": "e400163e289bf911e1af2584f6845344a764124ad3eb8f20caf1b06039948763",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Plate-None-CounterTop-10/trial_T20190908_213356_017769/game.tw-pddl",
+      "conditions": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "check": "paired_first_model_request_rendered_prompt",
+      "status": "pass",
+      "detail": "Compare actual action model_request values, not just declared configuration",
+      "left_count": 15,
+      "right_count": 15,
+      "first_mismatch_request_index": null,
+      "left_sha256": "da9357cd3ba19dcb1f0e1108dbb1141ba09269c1efcb1a42a33bb75c55a482c2",
+      "right_sha256": "da9357cd3ba19dcb1f0e1108dbb1141ba09269c1efcb1a42a33bb75c55a482c2",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Plate-None-CounterTop-10/trial_T20190908_213356_017769/game.tw-pddl",
+      "conditions": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "check": "paired_first_model_request_seed",
+      "status": "pass",
+      "detail": "Compare actual action model_request values, not just declared configuration",
+      "left_count": 15,
+      "right_count": 15,
+      "first_mismatch_request_index": null,
+      "left_sha256": "8904fcb39f296dff35a4e8239c69f501ba3792080198b9e719c82676b7efd6d3",
+      "right_sha256": "8904fcb39f296dff35a4e8239c69f501ba3792080198b9e719c82676b7efd6d3",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Plate-None-CounterTop-10/trial_T20190908_213356_017769/game.tw-pddl",
+      "conditions": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "check": "task_result_available",
+      "status": "pass",
+      "detail": "Completed result available",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "A"
+    },
+    {
+      "check": "result_identity",
+      "status": "pass",
+      "detail": "Result task/condition agrees with the expected roster",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "A"
+    },
+    {
+      "check": "event_task_isolation",
+      "status": "pass",
+      "detail": "Every event belongs to this task and condition",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "A"
+    },
+    {
+      "check": "initial_state_fingerprint",
+      "status": "pass",
+      "detail": "Fingerprint agrees with actual initial observation and task ID",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "memory_scope_and_transfer",
+      "status": "pass",
+      "detail": "Memory must be empty for A/first attempt, otherwise exactly this task's latest three committed reflections",
+      "expected_memory_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "actual_memory_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "actual_action_request_evidence",
+      "status": "pass",
+      "detail": "Actual action requests include rendered prompts and numeric seeds",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "action_request_coverage",
+      "status": "pass",
+      "detail": "Each observed environment action has a matching actual action request index",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "environment_action_limit",
+      "status": "pass",
+      "detail": "Observed 16 actual env_step calls in this execution; cap 30",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "environment_action_indexes",
+      "status": "pass",
+      "detail": "Actual env_step indexes are consecutive",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "stop_after_win",
+      "status": "skipped",
+      "detail": "No won=True observed in this execution",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "attempt_outcome_from_environment",
+      "status": "pass",
+      "detail": "attempt_end.success agrees with actual won signals",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "attempt_action_accounting",
+      "status": "pass",
+      "detail": "attempt_end.env_actions equals actual env_step count",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "initial_state_fingerprint",
+      "status": "pass",
+      "detail": "Fingerprint agrees with actual initial observation and task ID",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "reset_same_initial_state",
+      "status": "pass",
+      "detail": "Retry/restart initial state equals the first observed state",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "memory_scope_and_transfer",
+      "status": "pass",
+      "detail": "Memory must be empty for A/first attempt, otherwise exactly this task's latest three committed reflections",
+      "expected_memory_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "actual_memory_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "actual_action_request_evidence",
+      "status": "pass",
+      "detail": "Actual action requests include rendered prompts and numeric seeds",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "action_request_coverage",
+      "status": "pass",
+      "detail": "Each observed environment action has a matching actual action request index",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "environment_action_limit",
+      "status": "pass",
+      "detail": "Observed 16 actual env_step calls in this execution; cap 30",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "environment_action_indexes",
+      "status": "pass",
+      "detail": "Actual env_step indexes are consecutive",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "stop_after_win",
+      "status": "skipped",
+      "detail": "No won=True observed in this execution",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "attempt_outcome_from_environment",
+      "status": "pass",
+      "detail": "attempt_end.success agrees with actual won signals",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "attempt_action_accounting",
+      "status": "pass",
+      "detail": "attempt_end.env_actions equals actual env_step count",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "initial_state_fingerprint",
+      "status": "pass",
+      "detail": "Fingerprint agrees with actual initial observation and task ID",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "reset_same_initial_state",
+      "status": "pass",
+      "detail": "Retry/restart initial state equals the first observed state",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "memory_scope_and_transfer",
+      "status": "pass",
+      "detail": "Memory must be empty for A/first attempt, otherwise exactly this task's latest three committed reflections",
+      "expected_memory_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "actual_memory_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "actual_action_request_evidence",
+      "status": "pass",
+      "detail": "Actual action requests include rendered prompts and numeric seeds",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "action_request_coverage",
+      "status": "pass",
+      "detail": "Each observed environment action has a matching actual action request index",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "environment_action_limit",
+      "status": "pass",
+      "detail": "Observed 16 actual env_step calls in this execution; cap 30",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "environment_action_indexes",
+      "status": "pass",
+      "detail": "Actual env_step indexes are consecutive",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "stop_after_win",
+      "status": "skipped",
+      "detail": "No won=True observed in this execution",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "attempt_outcome_from_environment",
+      "status": "pass",
+      "detail": "attempt_end.success agrees with actual won signals",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "attempt_action_accounting",
+      "status": "pass",
+      "detail": "attempt_end.env_actions equals actual env_step count",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "A",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "result_attempt_evidence",
+      "status": "pass",
+      "detail": "Result attempt agrees with the latest completed logged execution",
+      "attempt_index": 1,
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "A"
+    },
+    {
+      "check": "result_attempt_evidence",
+      "status": "pass",
+      "detail": "Result attempt agrees with the latest completed logged execution",
+      "attempt_index": 2,
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "A"
+    },
+    {
+      "check": "result_attempt_evidence",
+      "status": "pass",
+      "detail": "Result attempt agrees with the latest completed logged execution",
+      "attempt_index": 3,
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "A"
+    },
+    {
+      "check": "result_final_outcome",
+      "status": "pass",
+      "detail": "Final success agrees with logged completed attempts",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "A"
+    },
+    {
+      "check": "result_first_attempt_outcome",
+      "status": "pass",
+      "detail": "First-attempt result agrees with logged completed attempt",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "A"
+    },
+    {
+      "check": "task_result_available",
+      "status": "pass",
+      "detail": "Completed result available",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B"
+    },
+    {
+      "check": "result_identity",
+      "status": "pass",
+      "detail": "Result task/condition agrees with the expected roster",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B"
+    },
+    {
+      "check": "event_task_isolation",
+      "status": "pass",
+      "detail": "Every event belongs to this task and condition",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B"
+    },
+    {
+      "check": "initial_state_fingerprint",
+      "status": "pass",
+      "detail": "Fingerprint agrees with actual initial observation and task ID",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "memory_scope_and_transfer",
+      "status": "pass",
+      "detail": "Memory must be empty for A/first attempt, otherwise exactly this task's latest three committed reflections",
+      "expected_memory_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "actual_memory_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "actual_action_request_evidence",
+      "status": "pass",
+      "detail": "Actual action requests include rendered prompts and numeric seeds",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "action_request_coverage",
+      "status": "pass",
+      "detail": "Each observed environment action has a matching actual action request index",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "environment_action_limit",
+      "status": "pass",
+      "detail": "Observed 16 actual env_step calls in this execution; cap 30",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "environment_action_indexes",
+      "status": "pass",
+      "detail": "Actual env_step indexes are consecutive",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "stop_after_win",
+      "status": "skipped",
+      "detail": "No won=True observed in this execution",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "attempt_outcome_from_environment",
+      "status": "pass",
+      "detail": "attempt_end.success agrees with actual won signals",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "attempt_action_accounting",
+      "status": "pass",
+      "detail": "attempt_end.env_actions equals actual env_step count",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "reflection_provenance",
+      "status": "pass",
+      "detail": "Committed reflection is this failed attempt's actual model output",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 1,
+      "execution": 1
+    },
+    {
+      "check": "initial_state_fingerprint",
+      "status": "pass",
+      "detail": "Fingerprint agrees with actual initial observation and task ID",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "reset_same_initial_state",
+      "status": "pass",
+      "detail": "Retry/restart initial state equals the first observed state",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "memory_scope_and_transfer",
+      "status": "pass",
+      "detail": "Memory must be empty for A/first attempt, otherwise exactly this task's latest three committed reflections",
+      "expected_memory_sha256": "015804ddebc3c9ed321f1c869325b8f574ed40006be81f7b9364e093730f9eff",
+      "actual_memory_sha256": "015804ddebc3c9ed321f1c869325b8f574ed40006be81f7b9364e093730f9eff",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "actual_action_request_evidence",
+      "status": "pass",
+      "detail": "Actual action requests include rendered prompts and numeric seeds",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "action_request_coverage",
+      "status": "pass",
+      "detail": "Each observed environment action has a matching actual action request index",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "environment_action_limit",
+      "status": "pass",
+      "detail": "Observed 11 actual env_step calls in this execution; cap 30",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "environment_action_indexes",
+      "status": "pass",
+      "detail": "Actual env_step indexes are consecutive",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "memory_visible_to_model",
+      "status": "pass",
+      "detail": "Actual first action request includes each retained reflection after boundary-only str.strip(), matching the pinned EnvironmentHistory formatter; internal whitespace is unchanged",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "stop_after_win",
+      "status": "skipped",
+      "detail": "No won=True observed in this execution",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "attempt_outcome_from_environment",
+      "status": "pass",
+      "detail": "attempt_end.success agrees with actual won signals",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "attempt_action_accounting",
+      "status": "pass",
+      "detail": "attempt_end.env_actions equals actual env_step count",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "reflection_provenance",
+      "status": "pass",
+      "detail": "Committed reflection is this failed attempt's actual model output",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 2,
+      "execution": 2
+    },
+    {
+      "check": "initial_state_fingerprint",
+      "status": "pass",
+      "detail": "Fingerprint agrees with actual initial observation and task ID",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "reset_same_initial_state",
+      "status": "pass",
+      "detail": "Retry/restart initial state equals the first observed state",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "memory_scope_and_transfer",
+      "status": "pass",
+      "detail": "Memory must be empty for A/first attempt, otherwise exactly this task's latest three committed reflections",
+      "expected_memory_sha256": "5947730df34a92151565a33538977db49dab8c6bce102ce8806499b9044afff6",
+      "actual_memory_sha256": "5947730df34a92151565a33538977db49dab8c6bce102ce8806499b9044afff6",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "actual_action_request_evidence",
+      "status": "pass",
+      "detail": "Actual action requests include rendered prompts and numeric seeds",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "action_request_coverage",
+      "status": "pass",
+      "detail": "Each observed environment action has a matching actual action request index",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "environment_action_limit",
+      "status": "pass",
+      "detail": "Observed 10 actual env_step calls in this execution; cap 30",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "environment_action_indexes",
+      "status": "pass",
+      "detail": "Actual env_step indexes are consecutive",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "memory_visible_to_model",
+      "status": "pass",
+      "detail": "Actual first action request includes each retained reflection after boundary-only str.strip(), matching the pinned EnvironmentHistory formatter; internal whitespace is unchanged",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "stop_after_win",
+      "status": "skipped",
+      "detail": "No won=True observed in this execution",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "attempt_outcome_from_environment",
+      "status": "pass",
+      "detail": "attempt_end.success agrees with actual won signals",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "attempt_action_accounting",
+      "status": "pass",
+      "detail": "attempt_end.env_actions equals actual env_step count",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B",
+      "attempt_index": 3,
+      "execution": 3
+    },
+    {
+      "check": "result_attempt_evidence",
+      "status": "pass",
+      "detail": "Result attempt agrees with the latest completed logged execution",
+      "attempt_index": 1,
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B"
+    },
+    {
+      "check": "result_attempt_evidence",
+      "status": "pass",
+      "detail": "Result attempt agrees with the latest completed logged execution",
+      "attempt_index": 2,
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B"
+    },
+    {
+      "check": "result_attempt_evidence",
+      "status": "pass",
+      "detail": "Result attempt agrees with the latest completed logged execution",
+      "attempt_index": 3,
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B"
+    },
+    {
+      "check": "result_final_outcome",
+      "status": "pass",
+      "detail": "Final success agrees with logged completed attempts",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B"
+    },
+    {
+      "check": "result_first_attempt_outcome",
+      "status": "pass",
+      "detail": "First-attempt result agrees with logged completed attempt",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "condition": "B"
+    },
+    {
+      "check": "paired_first_initial_state",
+      "status": "pass",
+      "detail": "Actual attempt-start values match",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "conditions": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "check": "paired_first_seed",
+      "status": "pass",
+      "detail": "Actual attempt-start values match",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "conditions": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "check": "paired_first_action_sequence",
+      "status": "pass",
+      "detail": "Compare actual environment-step sequences; partial runs compare observed prefixes only",
+      "left_count": 16,
+      "right_count": 16,
+      "left_sha256": "faa3b8a77951a222bd872365d12776bdf8a7957136a67fa02a3b3f4a8cc95525",
+      "right_sha256": "faa3b8a77951a222bd872365d12776bdf8a7957136a67fa02a3b3f4a8cc95525",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "conditions": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "check": "paired_first_won_sequence",
+      "status": "pass",
+      "detail": "Compare actual environment-step sequences; partial runs compare observed prefixes only",
+      "left_count": 16,
+      "right_count": 16,
+      "left_sha256": "822beeddb26e880162defdd0d197cf4652a8ff3031424d89a75a2b4089979205",
+      "right_sha256": "822beeddb26e880162defdd0d197cf4652a8ff3031424d89a75a2b4089979205",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "conditions": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "check": "paired_first_model_request_rendered_prompt",
+      "status": "pass",
+      "detail": "Compare actual action model_request values, not just declared configuration",
+      "left_count": 16,
+      "right_count": 16,
+      "first_mismatch_request_index": null,
+      "left_sha256": "7d2417c58febe2b598933dbe6f348423a360216e4077c2e34ed9cd4030d25fcd",
+      "right_sha256": "7d2417c58febe2b598933dbe6f348423a360216e4077c2e34ed9cd4030d25fcd",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "conditions": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "check": "paired_first_model_request_seed",
+      "status": "pass",
+      "detail": "Compare actual action model_request values, not just declared configuration",
+      "left_count": 16,
+      "right_count": 16,
+      "first_mismatch_request_index": null,
+      "left_sha256": "61efabda6418f170b81bcc06f0be95de881d4bb35bc1d93d3b968e91219a7d03",
+      "right_sha256": "61efabda6418f170b81bcc06f0be95de881d4bb35bc1d93d3b968e91219a7d03",
+      "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+      "conditions": [
+        "A",
+        "B"
+      ]
+    }
+  ]
+}

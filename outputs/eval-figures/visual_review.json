@@ -1,0 +1,55 @@
+{
+  "reviewed_at_utc": "2026-11-23T02:44:05.250660+00:00",
+  "reviewer": "Codex visual inspection of actual rendered PNGs; not human team approval",
+  "status": "passed RGB visual and source-label review",
+  "assets": [
+    {
+      "file": "figure1_success.png",
+      "sha256": "4d9ce3eb05ea2e0af4ec6599b57fb680a6be2870324bddd781acf53c274ae979",
+      "dimensions": [
+        2125,
+        1039
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "figure2_outcomes.png",
+      "sha256": "9dfe30a561d5aacfaaaf24c9e71a25afc92067883e474375c224119e3642838d",
+      "dimensions": [
+        2125,
+        720
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "figure3_costs.png",
+      "sha256": "783ac4c12acf2d569fa0f0bbf9d265b57ff5727203f3a0eba59ae3a0a45b353f",
+      "dimensions": [
+        2125,
+        1015
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    }
+  ],
+  "checks": [
+    "All three actual evaluation PNGs opened and inspected; no clipped text or intervals",
+    "First-attempt labels 5/30 in all conditions; final labels 5/30, 12/30, 14/30 agree with analysis",
+    "All 30 task columns appear in frozen manifest order; 0/1 labels make outcomes independent of color",
+    "Cost panels show calls 2090/1956/1873 and correctly rounded input/output token totals with separate units",
+    "Marginal Wilson intervals labeled explicitly; paired C-B inference is reported separately",
+    "Different marker shapes and text labels provide redundant condition encoding; source tables and vector PDF/SVG retained"
+  ],
+  "limits": [
+    "No physical grayscale print proof performed",
+    "This check does not certify team review or general superiority of C"
+  ]
+}

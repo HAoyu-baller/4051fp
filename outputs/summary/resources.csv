@@ -1,0 +1,11 @@
+run,run_id,gpu_resident_seconds,gpu_resident_hours,gpu_residency_complete,gpu_resident_seconds_is_lower_bound,peak_gpu_memory_bytes,peak_gpu_memory_complete,source
+/mnt/data/ruan/4051fp/runs/dev-ab-v1,1e7cdc7a842e4718bf5b4971b3925f3d,876.0862178870011,0.2433572827463892,True,False,15905504256,True,/mnt/data/ruan/4051fp/runs/dev-ab-v1/run_summary.json
+/mnt/data/ruan/4051fp/runs/dev-ab-v2-shard0,31584137f1e74773b17948e8234ba699,765.0330307449913,0.212509175206942,True,False,15797967872,True,/mnt/data/ruan/4051fp/runs/dev-ab-v2-shard0/run_summary.json
+/mnt/data/ruan/4051fp/runs/dev-ab-v2-shard1,4f07333a38ac41a5b8164cebd5f242c8,741.2160804410232,0.205893355678062,True,False,15888946688,True,/mnt/data/ruan/4051fp/runs/dev-ab-v2-shard1/run_summary.json
+/mnt/data/ruan/4051fp/runs/dev-c-v1-shard0,707789e0a96a4cd0ba6dc09e807ca9ed,305.63029653398553,0.08489730459277375,True,False,15770556928,True,/mnt/data/ruan/4051fp/runs/dev-c-v1-shard0/run_summary.json
+/mnt/data/ruan/4051fp/runs/dev-c-v1-shard1,a0db92ec716c4e758f24bda6e841dc20,278.16897661500843,0.07726916017083568,True,False,15838844928,True,/mnt/data/ruan/4051fp/runs/dev-c-v1-shard1/run_summary.json
+/mnt/data/ruan/4051fp/runs/dev-pilot-v1,9d87e5e5ba9e4d1c866ec8cf79ad2d5f,72.21818197099492,0.020060606103054143,True,False,15749316096,True,/mnt/data/ruan/4051fp/runs/dev-pilot-v1/run_summary.json
+/mnt/data/ruan/4051fp/runs/dev-pilot-v2,7b7ddf1b00ca403b9744292b0040ef12,38.37499977002153,0.010659722158339314,True,False,15708298752,True,/mnt/data/ruan/4051fp/runs/dev-pilot-v2/run_summary.json
+/mnt/data/ruan/4051fp/runs/dev-pilot-v3,b18c61a5a6d14ef0bcc93d31bdf10e2c,141.18310857500182,0.03921753015972273,True,False,15876286976,True,/mnt/data/ruan/4051fp/runs/dev-pilot-v3/run_summary.json
+/mnt/data/ruan/4051fp/runs/eval-final-shard0,7ad79d33d362424c9a47c1d0b1133331,3111.468055375037,0.8642966820486213,True,False,15888956416,True,/mnt/data/ruan/4051fp/runs/eval-final-shard0/run_summary.json
+/mnt/data/ruan/4051fp/runs/eval-final-shard1,cdad1e961de24879b490e44fcff283cd,2435.416430554993,0.6765045640430536,True,False,15929439744,True,/mnt/data/ruan/4051fp/runs/eval-final-shard1/run_summary.json

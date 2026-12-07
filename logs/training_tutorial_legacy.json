@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-11-23T01:31:09.360797+00:00",
+  "purpose": "CPU training tutorial demonstrating the complete goal and won signal",
+  "split": "train",
+  "task_id": "json_2.1.1/train/pick_and_place_simple-AlarmClock-None-Desk-307/trial_T20190907_072303_146844/game.tw-pddl",
+  "gamefile": "/mnt/data/ruan/4051fp/data-legacy/json_2.1.1/train/pick_and_place_simple-AlarmClock-None-Desk-307/trial_T20190907_072303_146844/game.tw-pddl",
+  "gamefile_sha256": "7f930d41aa8ac9b554f66f260686b5fecc478351943b79bdbfafab571a5cdeb2",
+  "model_result": false,
+  "excluded_from_all_agent_metrics": true,
+  "model_calls": 0,
+  "gpu_seconds": 0,
+  "plan_source": "Fixed manual script authored after inspecting this training task's PDDL; not model-generated. No development or held-out gold was read for this tutorial.",
+  "steps": [
+    {
+      "action": "go to sidetable 1",
+      "observation": "You arrive at loc 20. On the sidetable 1, you see a alarmclock 3, a alarmclock 2, a alarmclock 1, a creditcard 1, a desklamp 1, a keychain 1, a pen 3, a pen 2, and a pencil 3.",
+      "reward": 0.0,
+      "done": false,
+      "won": false
+    },
+    {
+      "action": "take alarmclock 1 from sidetable 1",
+      "observation": "You pick up the alarmclock 1 from the sidetable 1.",
+      "reward": 0.0,
+      "done": false,
+      "won": false
+    },
+    {
+      "action": "go to desk 1",
+      "observation": "You arrive at loc 1. On the desk 1, you see a book 2, a bowl 1, a cd 3, a pencil 2, a pencil 1, and a remotecontrol 1.",
+      "reward": 0.0,
+      "done": false,
+      "won": false
+    },
+    {
+      "action": "put alarmclock 1 in/on desk 1",
+      "observation": "You put the alarmclock 1 in/on the desk 1.",
+      "reward": 1.0,
+      "done": true,
+      "won": true
+    }
+  ],
+  "initial_observation": "-= Welcome to TextWorld, ALFRED! =-\n\nYou are in the middle of a room. Looking quickly around you, you see a bed 1, a desk 1, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a laundryhamper 1, a shelf 2, a shelf 1, and a sidetable 1.\n\nYour task is to: put a alarmclock in desk.",
+  "success": true,
+  "success_criterion": "info['won'][0], not done"
+}

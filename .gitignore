@@ -1,0 +1,30 @@
+# Local state and regenerated work
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+cache/
+models/
+data/
+data-legacy/
+runs/
+reproduced/
+
+# Reports/posters and private deployment material are outside this repository.
+/report/
+/reports/
+/poster/
+/posters/
+/submission_*/
+/dist/
+/review/
+/env.sh
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+
+# Original compressed records in artifacts/ are intentionally versionable.

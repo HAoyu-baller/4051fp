@@ -1,0 +1,4 @@
+contrast,role,status,N,first_only_success,second_only_success,both_success,neither_success,paired_risk_difference,exact_mcnemar_p,holm_p,initial_failure_sets_equal,note,paired_bootstrap_lower,paired_bootstrap_upper
+C-B,primary,complete,10,1,2,2,5,-0.1,1.0,1.0,True,Recovery rates are not a paired contrast when their initial-failure sets differ. Partial pair counts describe the available intersection only and are not the prespecified full-split estimate.,-0.4,0.2
+B-A,secondary,complete,10,2,0,2,6,0.2,0.5,1.0,True,Recovery rates are not a paired contrast when their initial-failure sets differ. Partial pair counts describe the available intersection only and are not the prespecified full-split estimate.,,
+C-A,secondary,complete,10,1,0,2,7,0.1,1.0,1.0,True,Recovery rates are not a paired contrast when their initial-failure sets differ. Partial pair counts describe the available intersection only and are not the prespecified full-split estimate.,,

@@ -1,0 +1,62 @@
+{
+  "purpose": "CPU training-task interface test, excluded from agent outcomes",
+  "gamefile": "/mnt/data/ruan/4051fp/data-legacy/json_2.1.1/train/pick_and_place_simple-AlarmClock-None-Desk-307/trial_T20190907_072303_146844/game.tw-pddl",
+  "gamefile_sha256": "7f930d41aa8ac9b554f66f260686b5fecc478351943b79bdbfafab571a5cdeb2",
+  "expected_command": "put",
+  "repetitions": [
+    {
+      "initial_observation": "-= Welcome to TextWorld, ALFRED! =-\n\nYou are in the middle of a room. Looking quickly around you, you see a bed 1, a desk 1, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a laundryhamper 1, a shelf 2, a shelf 1, and a sidetable 1.\n\nYour task is to: put a alarmclock in desk.",
+      "steps": [
+        {
+          "action": "go to bed 1",
+          "observation": "You arrive at loc 10. On the bed 1, you see a book 1, a laptop 2, a laptop 1, a pillow 2, and a pillow 1.",
+          "won": false
+        },
+        {
+          "action": "take book 1 from bed 1",
+          "observation": "You pick up the book 1 from the bed 1.",
+          "won": false
+        },
+        {
+          "action": "go to desk 1",
+          "observation": "You arrive at loc 1. On the desk 1, you see a book 2, a bowl 1, a cd 3, a pencil 2, a pencil 1, and a remotecontrol 1.",
+          "won": false
+        },
+        {
+          "action": "put book 1 in/on desk 1",
+          "observation": "You put the book 1 in/on the desk 1.",
+          "won": false
+        }
+      ]
+    },
+    {
+      "initial_observation": "-= Welcome to TextWorld, ALFRED! =-\n\nYou are in the middle of a room. Looking quickly around you, you see a bed 1, a desk 1, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a laundryhamper 1, a shelf 2, a shelf 1, and a sidetable 1.\n\nYour task is to: put a alarmclock in desk.",
+      "steps": [
+        {
+          "action": "go to bed 1",
+          "observation": "You arrive at loc 10. On the bed 1, you see a book 1, a laptop 2, a laptop 1, a pillow 2, and a pillow 1.",
+          "won": false
+        },
+        {
+          "action": "take book 1 from bed 1",
+          "observation": "You pick up the book 1 from the bed 1.",
+          "won": false
+        },
+        {
+          "action": "go to desk 1",
+          "observation": "You arrive at loc 1. On the desk 1, you see a book 2, a bowl 1, a cd 3, a pencil 2, a pencil 1, and a remotecontrol 1.",
+          "won": false
+        },
+        {
+          "action": "put book 1 in/on desk 1",
+          "observation": "You put the book 1 in/on the desk 1.",
+          "won": false
+        }
+      ]
+    }
+  ],
+  "same_observed_trajectory_after_reset": true,
+  "pickup_confirmed": true,
+  "placement_confirmed": true,
+  "passed": true
+}

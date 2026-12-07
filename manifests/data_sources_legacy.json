@@ -1,0 +1,25 @@
+{
+  "data_root": "/home/ruan/4051fp/data-legacy",
+  "storage_root": "/mnt/data/ruan/4051fp/data-legacy",
+  "archives": [
+    {
+      "release": "0.2.2",
+      "name": "json_2.1.1_json.zip",
+      "url": "https://github.com/alfworld/alfworld/releases/download/0.2.2/json_2.1.1_json.zip",
+      "sha256": "25171f16e20ad7b048c47275c45b0babf3aa1cbab29cec97387922350a9844bc"
+    },
+    {
+      "release": "0.2.2",
+      "name": "json_2.1.1_pddl.zip",
+      "url": "https://github.com/alfworld/alfworld/releases/download/0.2.2/json_2.1.1_pddl.zip",
+      "sha256": "913942ebed06659ea0da2f8122512d98bc6add30d84961ca803132d8fbcad585"
+    },
+    {
+      "release": "0.2.2",
+      "name": "json_2.1.1_tw-pddl.zip",
+      "url": "https://github.com/alfworld/alfworld/releases/download/0.2.2/json_2.1.1_tw-pddl.zip",
+      "sha256": "d376c4bbb097c068528a2a9805e358e4cd14bc75c4d68a24e5141aebd234ef67"
+    }
+  ],
+  "purpose": "Official legacy prepared games; separate from initial incompatible 2.1.3 prepared games"
+}

@@ -1,0 +1,10 @@
+condition,metric,observed_total,known_tasks,expected_tasks,measurement_complete,plotted_value,scale_divisor,axis_unit
+A,model_calls,2090,30,30,True,2090.0,1,count
+B,model_calls,1956,30,30,True,1956.0,1,count
+C,model_calls,1873,30,30,True,1873.0,1,count
+A,input_tokens,4188359,30,30,True,4.188359,1000000,millions
+B,input_tokens,4352391,30,30,True,4.352391,1000000,millions
+C,input_tokens,3942966,30,30,True,3.942966,1000000,millions
+A,output_tokens,46258,30,30,True,46.258,1000,thousands
+B,output_tokens,52543,30,30,True,52.543,1000,thousands
+C,output_tokens,43581,30,30,True,43.581,1000,thousands

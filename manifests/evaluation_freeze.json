@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "frozen_at_utc": "2026-11-23T01:49:13.279879+00:00",
+  "purpose": "One final C instruction selected using development data only, before held-out model execution",
+  "selection_rule": "Retain the valid single candidate independent of development score, as recorded before its run",
+  "development_observation": {
+    "tasks": 10,
+    "first_attempt_success": {
+      "A": 2,
+      "B": 2,
+      "C": 2
+    },
+    "final_success": {
+      "A": 2,
+      "B": 4,
+      "C": 3
+    }
+  },
+  "development_evidence": {
+    "analysis_sha256": "56aef7374b96933d1ab2aa0570319a9967af589bc6ff254294a1a1cc08889b99",
+    "audit_sha256": "4d3ac8825ac67effabd3157b728287a856f79af55d560089b53d952f938aa9eb",
+    "same_actual_first_attempts_verified": true
+  },
+  "expected_eval_tasks": 30,
+  "conditions": [
+    "A",
+    "B",
+    "C"
+  ],
+  "eval_task_ids": [
+    "json_2.1.1/valid_unseen/pick_two_obj_and_place-KeyChain-None-Safe-219/trial_T20190909_012027_782483/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_two_obj_and_place-SoapBar-None-GarbageCan-424/trial_T20190909_064053_839817/game.tw-pddl",
+    "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220656_510400/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Potato-None-GarbageCan-10/trial_T20190907_161853_945788/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-Cabinet-424/trial_T20190908_214946_567644/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Egg-None-Microwave-10/trial_T20190909_120632_691361/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Apple-None-Fridge-10/trial_T20190906_182259_116320/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_two_obj_and_place-SoapBar-None-Cabinet-424/trial_T20190909_081720_491733/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_two_obj_and_place-CD-None-Safe-308/trial_T20190907_050942_897916/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_two_obj_and_place-PepperShaker-None-Drawer-10/trial_T20190908_010306_215435/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Plate-None-CounterTop-10/trial_T20190908_213533_897289/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_two_obj_and_place-Pillow-None-Sofa-219/trial_T20190907_163327_486300/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Lettuce-None-CounterTop-10/trial_T20190909_123133_763972/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-10/trial_T20190907_171806_406231/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-10/trial_T20190907_183807_477267/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_and_place_simple-SaltShaker-None-Cabinet-10/trial_T20190906_191445_723170/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Mug-None-Cabinet-10/trial_T20190909_021200_669381/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_two_obj_and_place-PepperShaker-None-Drawer-10/trial_T20190912_221141_608117/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_two_obj_and_place-Pillow-None-Sofa-219/trial_T20190907_163240_345855/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_two_obj_and_place-KeyChain-None-Safe-219/trial_T20190909_011803_423115/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Spatula-None-Drawer-10/trial_T20190907_080730_211959/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Lettuce-None-CounterTop-10/trial_T20190909_174807_646433/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Mug-None-CoffeeMachine-10/trial_T20190907_221208_560499/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_and_place_simple-SaltShaker-None-Drawer-10/trial_T20190909_021613_077537/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Tomato-None-GarbageCan-10/trial_T20190908_225453_272533/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Egg-None-GarbageCan-10/trial_T20190908_113523_123938/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_and_place_simple-Mug-None-Desk-308/trial_T20190909_203041_433487/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_and_place_simple-PepperShaker-None-Drawer-10/trial_T20190906_184021_215264/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_and_place_simple-Vase-None-Safe-219/trial_T20190908_205221_748352/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Bread-None-CounterTop-10/trial_T20190908_091835_825830/game.tw-pddl"
+  ],
+  "settings": {
+    "model_source": {
+      "repo_id": "Qwen/Qwen2.5-7B-Instruct",
+      "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "path": "/mnt/data/ruan/4051fp/models/Qwen2.5-7B-Instruct",
+      "dtype": "bfloat16",
+      "attention": "sdpa"
+    },
+    "packages": {
+      "torch": "2.7.1+cu128",
+      "transformers": "4.51.3",
+      "alfworld": "0.4.2",
+      "textworld": "1.7.0"
+    },
+    "seed": 4051,
+    "seed_rule": "sha256(base,task,attempt,purpose,index); excludes condition",
+    "context_limit": 8192,
+    "action_max_tokens": 128,
+    "reflection_max_tokens": 256,
+    "max_attempts": 3,
+    "max_actions": 30,
+    "do_sample": false,
+    "dtype": "bfloat16",
+    "attention": "sdpa",
+    "action_backend": "chat_assistant_prefill_v2_boundary_fix",
+    "action_assistant_prefill": ">",
+    "reflection_backend": "chat_generation_prompt",
+    "task_shards": 2,
+    "task_shard_rule": "manifest[split][task_shard_index::task_shards], then task_limit"
+  },
+  "file_sha256": {
+    "scripts/run_experiment.py": "7b0a446a7984ef9a4caa43812821e78b7ea3251ec086b82c08acc798a30b79d1",
+    "scripts/run_eval_shard.sh": "c3f89ae1d4d478ab552f4a96ca5f2293dd514fcbd491b0e32e91e2d776c3fec3",
+    "scripts/freeze_evaluation.py": "8b06388e78f1415c71f4cbabc965ad185b4f973c7ae920e68097674efb17ee47",
+    "scripts/analyze_comparison.py": "cb7f75bc32273e5bfe595d17df9d651718a2b1e86ccb944b05b4381f99f43528",
+    "scripts/summarize.py": "834eda4235d5a41bef2c4f7b8bb5e9e56290a44edc10f3239037e1768735f883",
+    "scripts/audit_run.py": "8facd743ca757d9996b5b9f121a73668543355ff4b0e3fdce5689f8f498b99fd",
+    "scripts/audit_suite.py": "3573a2b18ad3371fbd8dda0c5a89ec5a337ea141b8d4815884e43e48262fbffb",
+    "manifests/model.json": "d7350acde779c7ac9ca379cae97fe30964642860cdef23d3e12d31d8e8ddae9d",
+    "manifests/splits_final.json": "adaecd7f1b431d0820ee79d393cfc242b53711acf7112dfec97b77fd45c8337e",
+    "manifests/data_sources_legacy.json": "7ceeddc545046a1ccbd48bdd2801b73e7d70b32291f0cefa6c56356f46bbff30",
+    "manifests/provenance_correction.json": "9007b8d4d3de9b86f8075f38603a83851eaf198cb29c74acb1f58522860ca620",
+    "prompts/reflection_c_final.txt": "373f10c76202f2efd6c2d6635ba41e636b082ce57a3674b807211ba2bb235edc",
+    "notes/analysis_plan.md": "46495d7ae830de7ec32feec36806de9ddd973c1ac65e67467c1f9f562321e066",
+    "notes/c_design_decision.md": "ea5e0ced24570e01cdc1e3816b2acdfba1998e26da571f776679747930945135",
+    "vendor/reflexion/SOURCE.json": "a7839ed90d3dc2a49bcd0a158a6b589e98a10164ad765959ae12e4518b0ab8d2"
+  },
+  "vendor_file_sha256": {
+    "alfworld_runs/alfworld_trial.py": "fd5ca08e13baed73d65d3c3b156ad4f1e82f94afc72444c53d45cbd208efc6a7",
+    "alfworld_runs/env_history.py": "b41ee4eacbdb6f98b136f88ae2051de4bb65b583742c952ff100230090c87d0e",
+    "alfworld_runs/generate_reflections.py": "d7fbe4af7ff21ce9bc73ad2bcf16bf265682d1fb3554dc62985f3ada09997ef7",
+    "alfworld_runs/utils.py": "581cbd0eb677e8b535bb98bd2f7ef2a6c3d6fd7db71e261f1e93fa95844709a8",
+    "alfworld_runs/base_config.yaml": "d95e445ae3b3fc1f277a6ebd613678bf2c46a39a4975d8a12a85d642e8d40016",
+    "alfworld_runs/reflexion_few_shot_examples.txt": "5040995a3cdc88bce30fa26bec3ca4875ced8db98b7b2859f5c1614deec716e7",
+    "alfworld_runs/prompts/alfworld_3prompts.json": "a10976b4ae99f4802aa9e621933bb71065ae103f2bd273a24466ab1005fbc45a",
+    "alfworld_runs/main.py": "847b7b5eb8a374f5a2220a7e371089ab71d8ecea1484eeab03e5acafded864e0",
+    "LICENSE": "6e9db9e62fe5597c3f04a620136eadb7eb8e8f77ebb0e820f7098546fb8a08e6"
+  },
+  "source_correction_changes_task_inputs": false,
+  "hardware": "One RTX 5090 per shard; two disjoint shards; count both card-hours"
+}

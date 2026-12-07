@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-11-23T01:46:44.675221+00:00",
+  "complete": true,
+  "note": "Runs are separate experiments. Partial rates describe completed tasks only; missing tasks are never scored as failures. No results or costs are imputed.",
+  "runs": [
+    {
+      "run": "/mnt/data/ruan/4051fp/runs/dev-c-v1-shard1",
+      "run_id": "a0db92ec716c4e758f24bda6e841dc20",
+      "split": "dev",
+      "manifest_sha256": "96f98920227b1b7a3c829bbc2d003639a7b039cbe6e6b3987d368c14adb47856",
+      "complete": true,
+      "outcomes_complete": true,
+      "task_costs_complete": true,
+      "conditions": [
+        {
+          "condition": "C",
+          "complete": true,
+          "expected_tasks": 5,
+          "complete_tasks": 5,
+          "missing_tasks": 0,
+          "incomplete_tasks": 0,
+          "invalid_or_duplicate_tasks": 0,
+          "first_attempt_success": {
+            "n": 1,
+            "N": 5,
+            "rate": 0.2,
+            "scope": "all_expected_tasks"
+          },
+          "final_success": {
+            "n": 2,
+            "N": 5,
+            "rate": 0.4,
+            "scope": "all_expected_tasks"
+          },
+          "recovery": {
+            "n": 1,
+            "N": 4,
+            "rate": 0.25,
+            "scope": "all_expected_tasks"
+          },
+          "initially_failed_task_ids": [
+            "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+            "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+            "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+            "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl"
+          ],
+          "failure_set_complete": true,
+          "cost": {
+            "model_calls": {
+              "observed_total": 221,
+              "known_task_count": 5,
+              "expected_task_count": 5,
+              "complete": true
+            },
+            "input_tokens": {
+              "observed_total": 473848,
+              "known_task_count": 5,
+              "expected_task_count": 5,
+              "complete": true
+            },
+            "output_tokens": {
+              "observed_total": 7198,
+              "known_task_count": 5,
+              "expected_task_count": 5,
+              "complete": true
+            },
+            "model_wall_seconds": {
+              "observed_total": 140.5274438051274,
+              "known_task_count": 5,
+              "expected_task_count": 5,
+              "complete": true
+            },
+            "task_wall_seconds": {
+              "observed_total": 270.2659158731112,
+              "known_task_count": 5,
+              "expected_task_count": 5,
+              "complete": true
+            }
+          }
+        }
+      ],
+      "paired_AB": null,
+      "resources": {
+        "source": "/mnt/data/ruan/4051fp/runs/dev-c-v1-shard1/run_summary.json",
+        "gpu_resident_seconds": 278.16897661500843,
+        "gpu_resident_hours": 0.07726916017083568,
+        "gpu_residency_complete": true,
+        "gpu_resident_seconds_is_lower_bound": false,
+        "peak_gpu_memory_bytes": 15838844928,
+        "peak_gpu_memory_complete": true,
+        "peak_gpu_memory_is_lower_bound": false,
+        "status": "complete",
+        "note": "Run-level measured totals only; not duplicated per condition or reconstructed from inference time."
+      },
+      "unexpected_results": [],
+      "issues": [],
+      "per_task": [
+        {
+          "run": "/mnt/data/ruan/4051fp/runs/dev-c-v1-shard1",
+          "run_id": "a0db92ec716c4e758f24bda6e841dc20",
+          "split": "dev",
+          "condition": "C",
+          "task_id": "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+          "status": "complete",
+          "issue": null,
+          "first_attempt_success": false,
+          "success": false,
+          "attempts": 3,
+          "result_path": "/mnt/data/ruan/4051fp/runs/dev-c-v1-shard1/tasks/4eeb58fc6be179e5_C/result.json",
+          "cost_source": "result.cost (includes historical interrupted calls)",
+          "model_calls": 66,
+          "input_tokens": 147688,
+          "output_tokens": 1950,
+          "model_wall_seconds": 39.920367245271336,
+          "task_wall_seconds": 94.7271970140282
+        },
+        {
+          "run": "/mnt/data/ruan/4051fp/runs/dev-c-v1-shard1",
+          "run_id": "a0db92ec716c4e758f24bda6e841dc20",
+          "split": "dev",
+          "condition": "C",
+          "task_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+          "status": "complete",
+          "issue": null,
+          "first_attempt_success": false,
+          "success": false,
+          "attempts": 3,
+          "result_path": "/mnt/data/ruan/4051fp/runs/dev-c-v1-shard1/tasks/cccd42fe02636e24_C/result.json",
+          "cost_source": "result.cost (includes historical interrupted calls)",
+          "model_calls": 42,
+          "input_tokens": 80392,
+          "output_tokens": 1676,
+          "model_wall_seconds": 30.496249320625793,
+          "task_wall_seconds": 61.4377364370157
+        },
+        {
+          "run": "/mnt/data/ruan/4051fp/runs/dev-c-v1-shard1",
+          "run_id": "a0db92ec716c4e758f24bda6e841dc20",
+          "split": "dev",
+          "condition": "C",
+          "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+          "status": "complete",
+          "issue": null,
+          "first_attempt_success": false,
+          "success": false,
+          "attempts": 3,
+          "result_path": "/mnt/data/ruan/4051fp/runs/dev-c-v1-shard1/tasks/3e093327ac5e7584_C/result.json",
+          "cost_source": "result.cost (includes historical interrupted calls)",
+          "model_calls": 62,
+          "input_tokens": 140355,
+          "output_tokens": 2143,
+          "model_wall_seconds": 41.53774971415987,
+          "task_wall_seconds": 67.71103180001955
+        },
+        {
+          "run": "/mnt/data/ruan/4051fp/runs/dev-c-v1-shard1",
+          "run_id": "a0db92ec716c4e758f24bda6e841dc20",
+          "split": "dev",
+          "condition": "C",
+          "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Plate-None-CounterTop-10/trial_T20190908_213356_017769/game.tw-pddl",
+          "status": "complete",
+          "issue": null,
+          "first_attempt_success": true,
+          "success": true,
+          "attempts": 1,
+          "result_path": "/mnt/data/ruan/4051fp/runs/dev-c-v1-shard1/tasks/2ff44482be170dd8_C/result.json",
+          "cost_source": "result.cost (includes historical interrupted calls)",
+          "model_calls": 15,
+          "input_tokens": 30715,
+          "output_tokens": 357,
+          "model_wall_seconds": 7.368932184996083,
+          "task_wall_seconds": 12.630962409020867
+        },
+        {
+          "run": "/mnt/data/ruan/4051fp/runs/dev-c-v1-shard1",
+          "run_id": "a0db92ec716c4e758f24bda6e841dc20",
+          "split": "dev",
+          "condition": "C",
+          "task_id": "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl",
+          "status": "complete",
+          "issue": null,
+          "first_attempt_success": false,
+          "success": true,
+          "attempts": 2,
+          "result_path": "/mnt/data/ruan/4051fp/runs/dev-c-v1-shard1/tasks/e7f5f58d4bbf0c1a_C/result.json",
+          "cost_source": "result.cost (includes historical interrupted calls)",
+          "model_calls": 36,
+          "input_tokens": 74698,
+          "output_tokens": 1072,
+          "model_wall_seconds": 21.20414534007432,
+          "task_wall_seconds": 33.758988213026896
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-11-23T01:29:17.478998+00:00",
+  "kind": "administrative_provenance_correction",
+  "affected_frozen_manifest": "manifests/splits_legacy.json",
+  "affected_manifest_sha256": "96f98920227b1b7a3c829bbc2d003639a7b039cbe6e6b3987d368c14adb47856",
+  "interpretation": "The source.archive_provenance list and derived pool/selection hashes in splits_legacy.json were inherited from the initial task-selection origin. They do not describe the prepared-game bytes used for legacy development. Per-task gamefile/traj hashes and prepared_games_release in that frozen manifest are correct and remain unchanged.",
+  "historical_selection_origin": {
+    "manifest": "manifests/splits.json",
+    "sha256": "8db7bf1fef04ea46f14d74bc0618da6f040d9c4b5639bb889172c8c89523815e",
+    "archive_provenance": [
+      {
+        "url": "https://github.com/alfworld/alfworld/releases/download/0.2.2/json_2.1.1_json.zip",
+        "sha256": "25171f16e20ad7b048c47275c45b0babf3aa1cbab29cec97387922350a9844bc"
+      },
+      {
+        "url": "https://github.com/alfworld/alfworld/releases/download/0.2.2/json_2.1.1_pddl.zip",
+        "sha256": "913942ebed06659ea0da2f8122512d98bc6add30d84961ca803132d8fbcad585"
+      },
+      {
+        "url": "https://github.com/alfworld/alfworld/releases/download/0.4.2/json_2.1.3_tw-pddl.zip",
+        "sha256": "5df77ea759f2211a4106082839ddbbb790f1ba4e7d097ed732cf453f72aa36cf"
+      }
+    ]
+  },
+  "actual_legacy_data_source": {
+    "manifest": "manifests/data_sources_legacy.json",
+    "sha256": "7ceeddc545046a1ccbd48bdd2801b73e7d70b32291f0cefa6c56356f46bbff30",
+    "archives": [
+      {
+        "release": "0.2.2",
+        "name": "json_2.1.1_json.zip",
+        "url": "https://github.com/alfworld/alfworld/releases/download/0.2.2/json_2.1.1_json.zip",
+        "sha256": "25171f16e20ad7b048c47275c45b0babf3aa1cbab29cec97387922350a9844bc"
+      },
+      {
+        "release": "0.2.2",
+        "name": "json_2.1.1_pddl.zip",
+        "url": "https://github.com/alfworld/alfworld/releases/download/0.2.2/json_2.1.1_pddl.zip",
+        "sha256": "913942ebed06659ea0da2f8122512d98bc6add30d84961ca803132d8fbcad585"
+      },
+      {
+        "release": "0.2.2",
+        "name": "json_2.1.1_tw-pddl.zip",
+        "url": "https://github.com/alfworld/alfworld/releases/download/0.2.2/json_2.1.1_tw-pddl.zip",
+        "sha256": "d376c4bbb097c068528a2a9805e358e4cd14bc75c4d68a24e5141aebd234ef67"
+      }
+    ],
+    "data_root": "/mnt/data/ruan/4051fp/data-legacy"
+  },
+  "frozen_task_identity_verified": true,
+  "game_and_trajectory_hashes_verified": true,
+  "new_final_manifest": "manifests/splits_final.json",
+  "applies_to": "All development A/B/C runs whose metadata.manifest_sha256 equals affected_manifest_sha256. This sidecar clarifies provenance without rewriting their metadata or outcomes.",
+  "method_or_data_change": false,
+  "no_resampling": true,
+  "new_final_manifest_sha256": "adaecd7f1b431d0820ee79d393cfc242b53711acf7112dfec97b77fd45c8337e"
+}

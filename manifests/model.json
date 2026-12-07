@@ -1,0 +1,7 @@
+{
+  "repo_id": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "path": "/mnt/data/ruan/4051fp/models/Qwen2.5-7B-Instruct",
+  "dtype": "bfloat16",
+  "attention": "sdpa"
+}

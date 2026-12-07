@@ -1,0 +1,248 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-11-23T01:50:36.119564+00:00",
+  "split": "dev",
+  "N_tasks": 10,
+  "synthetic_fixture": false,
+  "destination": "General course-paper figures; no specific publisher compliance claim",
+  "script_sha256": "55ad48177b8b6d4b7d3b0f093535ce7b72aa60ff0c3326bb7194eabebb899bb3",
+  "analysis_sha256": "56aef7374b96933d1ab2aa0570319a9967af589bc6ff254294a1a1cc08889b99",
+  "manifest_sha256": "96f98920227b1b7a3c829bbc2d003639a7b039cbe6e6b3987d368c14adb47856",
+  "manifest_task_order": [
+    "json_2.1.1/valid_unseen/look_at_obj_in_light-CD-None-DeskLamp-308/trial_T20190908_142046_281296/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_114656_768805/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_two_obj_and_place-SoapBar-None-GarbageCan-424/trial_T20190909_064221_368939/game.tw-pddl",
+    "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220604_010430/game.tw-pddl",
+    "json_2.1.1/valid_unseen/look_at_obj_in_light-Book-None-DeskLamp-308/trial_T20190908_020048_814402/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074106_050405/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_two_obj_and_place-CD-None-Safe-308/trial_T20190907_051056_585414/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Plate-None-CounterTop-10/trial_T20190908_213356_017769/game.tw-pddl",
+    "json_2.1.1/valid_unseen/look_at_obj_in_light-Bowl-None-DeskLamp-308/trial_T20190907_133919_856963/game.tw-pddl",
+    "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074124_966890/game.tw-pddl"
+  ],
+  "input_files": [
+    {
+      "path": "/Users/ruanhaoyu/Documents/Codex/2026-10-28/ni-a-b/work/4051fp/outputs/dev-analysis/analysis.json",
+      "sha256": "56aef7374b96933d1ab2aa0570319a9967af589bc6ff254294a1a1cc08889b99"
+    },
+    {
+      "path": "/Users/ruanhaoyu/Documents/Codex/2026-10-28/ni-a-b/work/4051fp/outputs/dev-analysis/condition_metrics.csv",
+      "sha256": "7e03423e5a1acdd83db454fbc3b1c5d6e0986196f2f1d93fa8cf81d7425a9d8c"
+    },
+    {
+      "path": "/Users/ruanhaoyu/Documents/Codex/2026-10-28/ni-a-b/work/4051fp/outputs/dev-analysis/paired_comparisons.csv",
+      "sha256": "df60f5707e9759e06b3757162bb5e00232ba56d4e8c0c1b3b507022242f4bedd"
+    },
+    {
+      "path": "/Users/ruanhaoyu/Documents/Codex/2026-10-28/ni-a-b/work/4051fp/outputs/dev-analysis/per_task.csv",
+      "sha256": "789f6f485dc55960a522d3a7f342688d61224eb97eabc0ba6656b8a61232d0b3"
+    },
+    {
+      "path": "/Users/ruanhaoyu/Documents/Codex/2026-10-28/ni-a-b/work/4051fp/outputs/dev-analysis/run_resources.csv",
+      "sha256": "52dd15799506ec510fa39c8d549ace6ae15783eb8f92374c15494bc8b32a4343"
+    }
+  ],
+  "source_runs": [
+    "/mnt/data/ruan/4051fp/runs/dev-ab-v2-shard0",
+    "/mnt/data/ruan/4051fp/runs/dev-ab-v2-shard1",
+    "/mnt/data/ruan/4051fp/runs/dev-c-v1-shard0",
+    "/mnt/data/ruan/4051fp/runs/dev-c-v1-shard1"
+  ],
+  "versions": {
+    "python": "3.12.5 (v3.12.5:ff3bc82f7c9, Aug  7 2024, 05:32:06) [Clang 13.0.0 (clang-1300.0.29.30)]",
+    "matplotlib": "3.10.8",
+    "numpy": "1.26.4",
+    "Pillow": "11.2.1"
+  },
+  "font": {
+    "family": "Arial",
+    "path": "/System/Library/Fonts/Supplemental/Arial.ttf",
+    "sha256": "525979822591a3447cfc49d943d6f7683508e25543407871c0ed8fed05fd2bd9",
+    "pdf_requested_type": 42,
+    "svg_text": "Editable text; recipient needs the font or its fallback"
+  },
+  "palette": {
+    "A": "#595959",
+    "B": "#0072B2",
+    "C": "#B45F06"
+  },
+  "markers": {
+    "A": "o",
+    "B": "s",
+    "C": "^"
+  },
+  "figures": [
+    {
+      "name": "figure1_success",
+      "caption": "The unit is a task: the same 10 fixed development tasks are paired across A (no reflection), B (original reflection), and C (revised reflection). Up to three attempts are allowed. This is small-sample, single-model/seed course evidence with limited representativeness; related tasks and layouts may induce dependence. DEVELOPMENT results informed method design and are exploratory, not held-out confirmation. Points show first-attempt (S1) and within-three-attempt (S3) success proportions. Whiskers are pointwise two-sided 95% Wilson intervals without continuity correction; labels give n/N. Colors and marker shapes redundantly identify conditions. These intervals describe task-level sampling uncertainty under a binomial working model, not between-seed variability, and do not test paired differences.",
+      "alt_text": "Two point-and-whisker panels of task success, with task counts and Wilson intervals.",
+      "width_mm": 180.0,
+      "height_mm": 88.0,
+      "source_table": "source_data/figure1_success.csv",
+      "files": [
+        {
+          "path": "figure1_success.png",
+          "sha256": "bac53982bbc1ea7032fbcd27f33e334b083c815abd4c5172fe290633d79a8d29",
+          "bytes": 89856,
+          "pixels": [
+            2125,
+            1039
+          ],
+          "dpi": [
+            299.9994,
+            299.9994
+          ],
+          "mode": "RGBA",
+          "opaque": true
+        },
+        {
+          "path": "figure1_success.pdf",
+          "sha256": "ce21d91958b0327ad20272e9cdb6badce5f13cff14c1b6a5b1f05bdf4f882ad0",
+          "bytes": 26209,
+          "contains_FontFile2": true,
+          "contains_Type3": false
+        },
+        {
+          "path": "figure1_success.svg",
+          "sha256": "3fec1f988b224f922e5649eeb6066cf62b083eaeec0b5224cb5092b02fe14c22",
+          "bytes": 20525
+        }
+      ]
+    },
+    {
+      "name": "figure2_outcomes",
+      "caption": "The unit is a task: the same 10 fixed development tasks are paired across A (no reflection), B (original reflection), and C (revised reflection). Up to three attempts are allowed. This is small-sample, single-model/seed course evidence with limited representativeness; related tasks and layouts may induce dependence. DEVELOPMENT results informed method design and are exploratory, not held-out confirmation. Each column is one task in the original frozen manifest order; no outcome sorting or task exclusion is used. Rows are conditions. Filled colored cells labeled 1 mean final success; white cells labeled 0 mean final failure. Labels remain interpretable without color. Exact task IDs and first/final outcomes are supplied in source data.",
+      "alt_text": "Binary matrix showing the same tasks across A/B/C, in frozen manifest order.",
+      "width_mm": 180.0,
+      "height_mm": 61.0,
+      "source_table": "source_data/figure2_outcomes.csv",
+      "files": [
+        {
+          "path": "figure2_outcomes.png",
+          "sha256": "17b5a9aba1b05a2e9f8ee519e9220149a6a042eef488d3312df0af5adc181327",
+          "bytes": 68007,
+          "pixels": [
+            2125,
+            720
+          ],
+          "dpi": [
+            299.9994,
+            299.9994
+          ],
+          "mode": "RGBA",
+          "opaque": true
+        },
+        {
+          "path": "figure2_outcomes.pdf",
+          "sha256": "cc10dfb106069b09f3c718d897e529a5e1e1e27418148bc0a9dfb6d195b674cc",
+          "bytes": 35018,
+          "contains_FontFile2": true,
+          "contains_Type3": false
+        },
+        {
+          "path": "figure2_outcomes.svg",
+          "sha256": "04dc8e188fc7f7773678ee8fc29e9ca9a36d86c9bde28ef7ab1dbce2cdce3d18",
+          "bytes": 20643
+        }
+      ]
+    },
+    {
+      "name": "figure3_costs",
+      "caption": "The unit is a task: the same 10 fixed development tasks are paired across A (no reflection), B (original reflection), and C (revised reflection). Up to three attempts are allowed. This is small-sample, single-model/seed course evidence with limited representativeness; related tasks and layouts may induce dependence. DEVELOPMENT results informed method design and are exploratory, not held-out confirmation. Panels show measured total model calls, input tokens, and output tokens, including reflection and prior interrupted computation. Axis unit scaling is labeled and recorded. No error bars are shown for these observed sums. If any contributing measurements are unknown, that condition/metric is labeled NA with measured task coverage; the raw observed partial sum remains in source data and is not displayed as a complete total. GPU residency includes shared run/loading overhead and is reported per unique run in run_resources.csv, never assigned to conditions or added to model inference time. Costs can fall through earlier success or premature failure and should be interpreted together with outcomes.",
+      "alt_text": "Three panels of measured total calls and input/output tokens; unavailable totals are explicit.",
+      "width_mm": 180.0,
+      "height_mm": 86.0,
+      "source_table": "source_data/figure3_costs.csv",
+      "files": [
+        {
+          "path": "figure3_costs.png",
+          "sha256": "228696d21a0951bf8952fac297db895264f055682c1c9f3f91f5066ff306ddd0",
+          "bytes": 106055,
+          "pixels": [
+            2125,
+            1015
+          ],
+          "dpi": [
+            299.9994,
+            299.9994
+          ],
+          "mode": "RGBA",
+          "opaque": true
+        },
+        {
+          "path": "figure3_costs.pdf",
+          "sha256": "1b78788ae4d158e05861e17db83d26d21a51d48de9a312eb7c3280c1542b4f64",
+          "bytes": 26544,
+          "contains_FontFile2": true,
+          "contains_Type3": false
+        },
+        {
+          "path": "figure3_costs.svg",
+          "sha256": "cea2e0d34fb255d65b7d22c089ef14db37fd6ced19773fd690abaa57986f26b4",
+          "bytes": 24677
+        }
+      ],
+      "axis_scaling": [
+        {
+          "metric": "model_calls",
+          "divide_by": 1,
+          "axis_unit": "count"
+        },
+        {
+          "metric": "input_tokens",
+          "divide_by": 1000000,
+          "axis_unit": "millions"
+        },
+        {
+          "metric": "output_tokens",
+          "divide_by": 1000,
+          "axis_unit": "thousands"
+        }
+      ]
+    }
+  ],
+  "qa": {
+    "status": "Awaiting final-size visual inspection of these exact artifacts",
+    "required": [
+      "Check fonts and clipping",
+      "Check interval and n/N labels",
+      "Inspect grayscale readability",
+      "Compare plotted values and task order to source tables",
+      "Check caption and cost completeness"
+    ]
+  },
+  "derived_source_files": [
+    {
+      "path": "source_data/analysis.json",
+      "sha256": "56aef7374b96933d1ab2aa0570319a9967af589bc6ff254294a1a1cc08889b99"
+    },
+    {
+      "path": "source_data/condition_metrics.csv",
+      "sha256": "7e03423e5a1acdd83db454fbc3b1c5d6e0986196f2f1d93fa8cf81d7425a9d8c"
+    },
+    {
+      "path": "source_data/figure1_success.csv",
+      "sha256": "d51ef859b5c92760f4bd6422e4d63a5a42b512ace0b57705b0c83de6bf3a5ce8"
+    },
+    {
+      "path": "source_data/figure2_outcomes.csv",
+      "sha256": "08e9962c8b395612d7bed82d1e8c9f13904169fff8a5093f478b9e1fda2b2091"
+    },
+    {
+      "path": "source_data/figure3_costs.csv",
+      "sha256": "f7e2d6a65b6920ea176941ac9536c340e17e7888b26d5cfba12edfb04e075d4f"
+    },
+    {
+      "path": "source_data/paired_comparisons.csv",
+      "sha256": "df60f5707e9759e06b3757162bb5e00232ba56d4e8c0c1b3b507022242f4bedd"
+    },
+    {
+      "path": "source_data/per_task.csv",
+      "sha256": "789f6f485dc55960a522d3a7f342688d61224eb97eabc0ba6656b8a61232d0b3"
+    },
+    {
+      "path": "source_data/run_resources.csv",
+      "sha256": "52dd15799506ec510fa39c8d549ace6ae15783eb8f92374c15494bc8b32a4343"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+run,run_id,gpu_resident_seconds,gpu_resident_hours,gpu_residency_complete,gpu_resident_seconds_is_lower_bound,peak_gpu_memory_bytes,peak_gpu_memory_complete,source
+/mnt/data/ruan/4051fp/runs/dev-ab-v2-shard1,4f07333a38ac41a5b8164cebd5f242c8,741.2160804410232,0.205893355678062,True,False,15888946688,True,/mnt/data/ruan/4051fp/runs/dev-ab-v2-shard1/run_summary.json

@@ -1,0 +1,69 @@
+{
+  "note": "Roles are analysis provenance, not changes to frozen run metadata. Never pool pilot and baseline accuracy. Include every run in the resource ledger.",
+  "runs": {
+    "dev-pilot-v1": {
+      "role": "interface_diagnostic",
+      "include_in_baseline_accuracy": false,
+      "include_in_project_cost": true,
+      "reason": "Chat response often starts with explanatory prose instead of an executable command."
+    },
+    "dev-pilot-v2": {
+      "role": "interface_diagnostic",
+      "include_in_baseline_accuracy": false,
+      "include_in_project_cost": true,
+      "reason": "continue_final_message with one-character > retained the assistant end token, causing empty first-line actions."
+    },
+    "dev-pilot-v3": {
+      "role": "corrected_backend_pilot",
+      "include_in_baseline_accuracy": false,
+      "include_in_project_cost": true,
+      "reason": "Two fixed development tasks used to validate the explicit open assistant boundary and end-to-end logging."
+    },
+    "dev-ab-v1": {
+      "role": "environment_compatibility_diagnostic",
+      "include_in_baseline_accuracy": false,
+      "include_in_project_cost": true,
+      "reason": "All ten fixed development tasks exposed a mismatch between original put examples and the 2.1.3 prepared-game move grammar. Superseded by the official compatible prepared games; retain all costs."
+    },
+    "dev-ab-v2-shard0": {
+      "role": "corrected_full_development_baseline_part_0",
+      "include_in_baseline_accuracy": true,
+      "include_in_project_cost": true,
+      "reason": "Official 0.2.2 prepared games, original task IDs at manifest positions 0,2,4,6,8; A and B."
+    },
+    "dev-ab-v2-shard1": {
+      "role": "corrected_full_development_baseline_part_1",
+      "include_in_baseline_accuracy": true,
+      "include_in_project_cost": true,
+      "reason": "Official 0.2.2 prepared games, original task IDs at manifest positions 1,3,5,7,9; A and B."
+    },
+    "dev-c-v1-shard0": {
+      "role": "corrected_full_development_intervention_part_0",
+      "include_in_baseline_accuracy": false,
+      "include_in_development_comparison": true,
+      "include_in_project_cost": true,
+      "reason": "Single C candidate on the same even-position development tasks and compatible official games; exploratory, not held-out."
+    },
+    "dev-c-v1-shard1": {
+      "role": "corrected_full_development_intervention_part_1",
+      "include_in_baseline_accuracy": false,
+      "include_in_development_comparison": true,
+      "include_in_project_cost": true,
+      "reason": "Single C candidate on the same odd-position development tasks and compatible official games; exploratory, not held-out."
+    },
+    "eval-final-shard0": {
+      "role": "frozen_held_out_evaluation_part_0",
+      "include_in_baseline_accuracy": false,
+      "include_in_held_out_comparison": true,
+      "include_in_project_cost": true,
+      "reason": "All A/B/C conditions on 15 even-position evaluation tasks; analyze jointly only after both evaluation shards are complete and audited."
+    },
+    "eval-final-shard1": {
+      "role": "frozen_held_out_evaluation_part_1",
+      "include_in_baseline_accuracy": false,
+      "include_in_held_out_comparison": true,
+      "include_in_project_cost": true,
+      "reason": "All A/B/C conditions on 15 odd-position evaluation tasks; analyze jointly only after both evaluation shards are complete and audited."
+    }
+  }
+}

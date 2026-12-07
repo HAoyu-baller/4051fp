@@ -1,0 +1,2 @@
+run,run_id,gpu_resident_seconds,gpu_resident_hours,gpu_residency_complete,gpu_resident_seconds_is_lower_bound,peak_gpu_memory_bytes,peak_gpu_memory_complete,source
+/mnt/data/ruan/4051fp/runs/dev-pilot-v3,b18c61a5a6d14ef0bcc93d31bdf10e2c,141.18310857500182,0.03921753015972273,True,False,15876286976,True,/mnt/data/ruan/4051fp/runs/dev-pilot-v3/run_summary.json

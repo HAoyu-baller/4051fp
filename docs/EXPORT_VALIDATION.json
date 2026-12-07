@@ -1,0 +1,53 @@
+{
+  "purpose": "Verify existing exported code and records; no model inference or new experiment",
+  "copied_files_verified": 158,
+  "adapted_files_verified": [
+    "tests/test_demo.py",
+    "demo/README.md"
+  ],
+  "archive_files_verified": 582,
+  "freeze_check": "pass",
+  "unit_tests": {
+    "passed": 16,
+    "skipped": 0
+  },
+  "saved_evaluation_audit": {
+    "status": "pass",
+    "counts": {
+      "pass": 3411,
+      "skipped": 199
+    },
+    "actual_first_attempt_pairing_verified": true
+  },
+  "reanalysis": {
+    "numerical_results_identical": true,
+    "identical_csvs": [
+      "condition_metrics.csv",
+      "paired_comparisons.csv"
+    ],
+    "only_differences": [
+      "/created_at_utc",
+      "/method/python_version",
+      "/per_task/*/result_path",
+      "/per_task/*/run",
+      "/provenance/*/run",
+      "/run_resources/*/run",
+      "/run_resources/*/source"
+    ]
+  },
+  "export_content_scan": {
+    "files_or_members_checked": 738,
+    "patterns_checked": [
+      "private_key",
+      "github_token",
+      "api_token",
+      "gpu_identifier",
+      "ssh_connection"
+    ],
+    "matches": 0,
+    "limitation": "Pattern scan, not an exhaustive security guarantee; historical filesystem paths are retained."
+  },
+  "new_document_local_links": "pass",
+  "new_inference_performed": false,
+  "github_uploaded": false
+}
