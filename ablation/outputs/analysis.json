@@ -1,0 +1,114 @@
+{
+  "scope": "Post-hoc exploratory ablation on the original 30 held-out tasks",
+  "conditions": {
+    "A": {
+      "tasks": 30,
+      "first_success": 5,
+      "final_success": 5,
+      "recovery": 0,
+      "initial_failures": 25,
+      "model_calls": 2090,
+      "input_tokens": 4188359,
+      "output_tokens": 46258
+    },
+    "B": {
+      "tasks": 30,
+      "first_success": 5,
+      "final_success": 12,
+      "recovery": 7,
+      "initial_failures": 25,
+      "model_calls": 1956,
+      "input_tokens": 4352391,
+      "output_tokens": 52543
+    },
+    "C": {
+      "tasks": 30,
+      "first_success": 5,
+      "final_success": 14,
+      "recovery": 9,
+      "initial_failures": 25,
+      "model_calls": 1873,
+      "input_tokens": 3942966,
+      "output_tokens": 43581
+    },
+    "D": {
+      "tasks": 30,
+      "first_success": 5,
+      "final_success": 12,
+      "recovery": 7,
+      "initial_failures": 25,
+      "model_calls": 1845,
+      "input_tokens": 3860493,
+      "output_tokens": 42843
+    },
+    "E": {
+      "tasks": 30,
+      "first_success": 5,
+      "final_success": 14,
+      "recovery": 9,
+      "initial_failures": 25,
+      "model_calls": 1847,
+      "input_tokens": 3953724,
+      "output_tokens": 43821
+    }
+  },
+  "comparisons": {
+    "D-B": {
+      "difference_pp": 0.0,
+      "paired_bootstrap_95_ci_pp": [
+        -20.0,
+        20.0
+      ],
+      "first_only": 4,
+      "second_only": 4,
+      "both_success": 8,
+      "neither_success": 14,
+      "exact_mcnemar_p": 1.0,
+      "holm_p": 1.0
+    },
+    "E-B": {
+      "difference_pp": 6.666666666666667,
+      "paired_bootstrap_95_ci_pp": [
+        -13.333333333333334,
+        26.666666666666668
+      ],
+      "first_only": 6,
+      "second_only": 4,
+      "both_success": 8,
+      "neither_success": 12,
+      "exact_mcnemar_p": 0.75390625,
+      "holm_p": 1.0
+    },
+    "C-D": {
+      "difference_pp": 6.666666666666667,
+      "paired_bootstrap_95_ci_pp": [
+        -10.0,
+        26.666666666666668
+      ],
+      "first_only": 5,
+      "second_only": 3,
+      "both_success": 9,
+      "neither_success": 13,
+      "exact_mcnemar_p": 0.7265625,
+      "holm_p": 1.0
+    },
+    "C-E": {
+      "difference_pp": 0.0,
+      "paired_bootstrap_95_ci_pp": [
+        -16.666666666666664,
+        16.666666666666664
+      ],
+      "first_only": 3,
+      "second_only": 3,
+      "both_success": 11,
+      "neither_success": 13,
+      "exact_mcnemar_p": 1.0,
+      "holm_p": 1.0
+    }
+  },
+  "gpu_card_hours": {
+    "D": 0.41901309411494164,
+    "E": 0.4243043647177466
+  },
+  "method": "Task-paired bootstrap, 20,000 draws, seed 4051; exact two-sided McNemar; Holm family of four new contrasts"
+}

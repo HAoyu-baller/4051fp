@@ -2,6 +2,8 @@
 
 [中文项目总结](docs/PROJECT_SUMMARY_ZH.md) · [Reproduction](docs/REPRODUCING.md) · [Source attribution](THIRD_PARTY_NOTICES.md)
 
+**New:** [Exploratory D/E ablation with complete records and analysis](ablation/README.md) (14 December 2026). The original A/B/C evaluation below remains the frozen primary study.
+
 This repository contains a completed AIAA4051 Project 3 study of inference-time reflection. A fixed **Qwen2.5-7B-Instruct** agent performs text-based household tasks in ALFWorld. We compare retries without reflection, original Reflexion, and one revised reflection instruction. **There is no model training or fine-tuning.**
 
 The project reuses [Reflexion](https://github.com/noahshinn/reflexion) and adds local-model execution, controlled experiment management, logging, analysis, and a recorded trajectory viewer. It does not claim to introduce the Reflexion algorithm. Reports and posters are intentionally excluded.

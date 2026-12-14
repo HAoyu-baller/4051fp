@@ -1,0 +1,14 @@
+{
+  "purpose": "Post-hoc exploratory ablation D/E on original 30 held-out tasks",
+  "original_runner_sha256": "7b0a446a7984ef9a4caa43812821e78b7ea3251ec086b82c08acc798a30b79d1",
+  "ablation_runner_sha256": "821955e51496f176f99108c415c2462374420349bfa8eeefab4e624dcbe842db",
+  "original_c_sha256": "373f10c76202f2efd6c2d6635ba41e636b082ce57a3674b807211ba2bb235edc",
+  "e_sha256": "1b337778a04a6b5229e1936c30df6f131a4db353e6a0b24b326f4b1efec0af6a",
+  "d_instruction_insert": "Keep your entire response to at most 100 words.",
+  "e_instruction_removal": "Return only these three short fields, at most 100 words in total:",
+  "task_manifest_sha256": "adaecd7f1b431d0820ee79d393cfc242b53711acf7112dfec97b77fd45c8337e",
+  "gpu_plan": {
+    "D": 0,
+    "E": 1
+  }
+}

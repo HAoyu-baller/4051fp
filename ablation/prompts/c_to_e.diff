@@ -1,0 +1,10 @@
+--- C
++++ E
+@@ -1,6 +1,6 @@
+ You will be given a failed interaction and plans from earlier attempts. Produce an evidence-grounded repair for the next attempt, which restarts from the original environment state. Use only the supplied interaction and examples. Check earlier plans against the latest feedback instead of automatically repeating them.
+ 
+-Return only these three short fields, at most 100 words in total:
++Return only these three short fields:
+ Evidence: State one or two observed action-feedback facts relevant to the failure. Seeing an object, holding it, and changing its state are different facts.
+ Failure: Identify the earliest supported, actionable failure. If the cause is uncertain, say so. "Nothing happens" alone does not establish a hidden cause, and not finding an object does not prove that it is absent from unsearched locations.
+ Plan: Give a short executable sequence from the reset state. Re-establish necessary physical prerequisites, retain useful observed locations, and change the failed step. Use exact command forms from the supplied examples or successful interaction, and state the expected feedback for the correction. If the cause is uncertain, include one informative check instead of repeating an unsupported action.
