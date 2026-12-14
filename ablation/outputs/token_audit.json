@@ -1,0 +1,615 @@
+{
+  "scope": "Held-out 30-task exploratory post-hoc audit; costs are task-paired",
+  "word_rule": "Python str.split whitespace count; regex alternative is in per_reflection.csv",
+  "conditions": {
+    "B": {
+      "success": 12,
+      "action_calls": 1909,
+      "reflection_calls": 47,
+      "reflection_words_mean": 176.25531914893617,
+      "reflection_words_median": 178.0,
+      "reflection_words_q1_q3": [
+        164.5,
+        185.0
+      ],
+      "reflection_tokens_mean": 255.48936170212767,
+      "reflection_tokens_median": 256.0,
+      "reflection_tokens_q1_q3": [
+        256.0,
+        256.0
+      ],
+      "reflection_256_cap_count": 45,
+      "reflection_256_cap_fraction": 0.9574468085106383,
+      "reflection_over_100_words_count": 47,
+      "cost_totals": {
+        "action_input": 4226738,
+        "action_output": 40535,
+        "reflection_input": 125653,
+        "reflection_output": 12008,
+        "total_input": 4352391,
+        "total_output": 52543,
+        "total_tokens": 4404934
+      }
+    },
+    "C": {
+      "success": 14,
+      "action_calls": 1830,
+      "reflection_calls": 43,
+      "reflection_words_mean": 67.18604651162791,
+      "reflection_words_median": 66.0,
+      "reflection_words_q1_q3": [
+        52.0,
+        73.0
+      ],
+      "reflection_tokens_mean": 97.11627906976744,
+      "reflection_tokens_median": 94.0,
+      "reflection_tokens_q1_q3": [
+        80.0,
+        105.0
+      ],
+      "reflection_256_cap_count": 0,
+      "reflection_256_cap_fraction": 0.0,
+      "reflection_over_100_words_count": 2,
+      "cost_totals": {
+        "action_input": 3826221,
+        "action_output": 39405,
+        "reflection_input": 116745,
+        "reflection_output": 4176,
+        "total_input": 3942966,
+        "total_output": 43581,
+        "total_tokens": 3986547
+      }
+    },
+    "D": {
+      "success": 12,
+      "action_calls": 1800,
+      "reflection_calls": 45,
+      "reflection_words_mean": 78.37777777777778,
+      "reflection_words_median": 77.0,
+      "reflection_words_q1_q3": [
+        68.0,
+        87.0
+      ],
+      "reflection_tokens_mean": 100.57777777777778,
+      "reflection_tokens_median": 94.0,
+      "reflection_tokens_q1_q3": [
+        85.0,
+        110.0
+      ],
+      "reflection_256_cap_count": 0,
+      "reflection_256_cap_fraction": 0.0,
+      "reflection_over_100_words_count": 6,
+      "cost_totals": {
+        "action_input": 3741969,
+        "action_output": 38317,
+        "reflection_input": 118524,
+        "reflection_output": 4526,
+        "total_input": 3860493,
+        "total_output": 42843,
+        "total_tokens": 3903336
+      }
+    },
+    "E": {
+      "success": 14,
+      "action_calls": 1804,
+      "reflection_calls": 43,
+      "reflection_words_mean": 87.5813953488372,
+      "reflection_words_median": 72.0,
+      "reflection_words_q1_q3": [
+        60.5,
+        114.5
+      ],
+      "reflection_tokens_mean": 125.18604651162791,
+      "reflection_tokens_median": 104.0,
+      "reflection_tokens_q1_q3": [
+        89.0,
+        164.5
+      ],
+      "reflection_256_cap_count": 2,
+      "reflection_256_cap_fraction": 0.046511627906976744,
+      "reflection_over_100_words_count": 14,
+      "cost_totals": {
+        "action_input": 3837509,
+        "action_output": 38438,
+        "reflection_input": 116215,
+        "reflection_output": 5383,
+        "total_input": 3953724,
+        "total_output": 43821,
+        "total_tokens": 3997545
+      }
+    }
+  },
+  "success_overlap": {
+    "D-B": {
+      "both_count": 8,
+      "first_only": [
+        "json_2.1.1/valid_unseen/pick_and_place_simple-SaltShaker-None-Cabinet-10/trial_T20190906_191445_723170/game.tw-pddl",
+        "json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Potato-None-GarbageCan-10/trial_T20190907_161853_945788/game.tw-pddl",
+        "json_2.1.1/valid_unseen/pick_two_obj_and_place-CD-None-Safe-308/trial_T20190907_050942_897916/game.tw-pddl",
+        "json_2.1.1/valid_unseen/pick_two_obj_and_place-PepperShaker-None-Drawer-10/trial_T20190912_221141_608117/game.tw-pddl"
+      ],
+      "second_only": [
+        "json_2.1.1/valid_unseen/pick_and_place_simple-PepperShaker-None-Drawer-10/trial_T20190906_184021_215264/game.tw-pddl",
+        "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Spatula-None-Drawer-10/trial_T20190907_080730_211959/game.tw-pddl",
+        "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Lettuce-None-CounterTop-10/trial_T20190909_123133_763972/game.tw-pddl",
+        "json_2.1.1/valid_unseen/pick_two_obj_and_place-Pillow-None-Sofa-219/trial_T20190907_163240_345855/game.tw-pddl"
+      ]
+    },
+    "E-C": {
+      "both_count": 11,
+      "first_only": [
+        "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220656_510400/game.tw-pddl",
+        "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-Cabinet-424/trial_T20190908_214946_567644/game.tw-pddl",
+        "json_2.1.1/valid_unseen/pick_two_obj_and_place-CD-None-Safe-308/trial_T20190907_050942_897916/game.tw-pddl"
+      ],
+      "second_only": [
+        "json_2.1.1/valid_unseen/pick_and_place_simple-Vase-None-Safe-219/trial_T20190908_205221_748352/game.tw-pddl",
+        "json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Egg-None-Microwave-10/trial_T20190909_120632_691361/game.tw-pddl",
+        "json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Lettuce-None-CounterTop-10/trial_T20190909_123133_763972/game.tw-pddl"
+      ]
+    }
+  },
+  "paired_costs": {
+    "D-B": {
+      "action_input": {
+        "mean_difference_per_task": -16158.966666666667,
+        "total_difference": -484769,
+        "paired_bootstrap_95_ci": [
+          -29136.44916666667,
+          -4193.6741666666685
+        ],
+        "two_sided_exact_sign_test": {
+          "positive": 7,
+          "negative": 18,
+          "ties": 5,
+          "exact_p": 0.043285250663757324
+        }
+      },
+      "action_output": {
+        "mean_difference_per_task": -73.93333333333334,
+        "total_difference": -2218,
+        "paired_bootstrap_95_ci": [
+          -174.7,
+          18.40249999999978
+        ],
+        "two_sided_exact_sign_test": {
+          "positive": 12,
+          "negative": 13,
+          "ties": 5,
+          "exact_p": 1.0
+        }
+      },
+      "reflection_input": {
+        "mean_difference_per_task": -237.63333333333333,
+        "total_difference": -7129,
+        "paired_bootstrap_95_ci": [
+          -542.9725000000001,
+          -17.565833333333405
+        ],
+        "two_sided_exact_sign_test": {
+          "positive": 9,
+          "negative": 16,
+          "ties": 5,
+          "exact_p": 0.2295229434967041
+        }
+      },
+      "reflection_output": {
+        "mean_difference_per_task": -249.4,
+        "total_difference": -7482,
+        "paired_bootstrap_95_ci": [
+          -295.335,
+          -200.3325000000001
+        ],
+        "two_sided_exact_sign_test": {
+          "positive": 0,
+          "negative": 25,
+          "ties": 5,
+          "exact_p": 5.960464477539063e-08
+        }
+      },
+      "total_input": {
+        "mean_difference_per_task": -16396.6,
+        "total_difference": -491898,
+        "paired_bootstrap_95_ci": [
+          -29597.742499999997,
+          -4302.878333333339
+        ],
+        "two_sided_exact_sign_test": {
+          "positive": 7,
+          "negative": 18,
+          "ties": 5,
+          "exact_p": 0.043285250663757324
+        }
+      },
+      "total_output": {
+        "mean_difference_per_task": -323.3333333333333,
+        "total_difference": -9700,
+        "paired_bootstrap_95_ci": [
+          -447.9683333333333,
+          -209.26583333333343
+        ],
+        "two_sided_exact_sign_test": {
+          "positive": 2,
+          "negative": 23,
+          "ties": 5,
+          "exact_p": 1.9431114196777344e-05
+        }
+      },
+      "total_tokens": {
+        "mean_difference_per_task": -16719.933333333334,
+        "total_difference": -501598,
+        "paired_bootstrap_95_ci": [
+          -29948.45333333333,
+          -4457.80416666668
+        ],
+        "two_sided_exact_sign_test": {
+          "positive": 7,
+          "negative": 18,
+          "ties": 5,
+          "exact_p": 0.043285250663757324
+        }
+      }
+    },
+    "E-C": {
+      "action_input": {
+        "mean_difference_per_task": 376.26666666666665,
+        "total_difference": 11288,
+        "paired_bootstrap_95_ci": [
+          -13055.696666666667,
+          13353.35499999999
+        ],
+        "two_sided_exact_sign_test": {
+          "positive": 13,
+          "negative": 12,
+          "ties": 5,
+          "exact_p": 1.0
+        }
+      },
+      "action_output": {
+        "mean_difference_per_task": -32.233333333333334,
+        "total_difference": -967,
+        "paired_bootstrap_95_ci": [
+          -152.93333333333334,
+          81.20083333333326
+        ],
+        "two_sided_exact_sign_test": {
+          "positive": 12,
+          "negative": 13,
+          "ties": 5,
+          "exact_p": 1.0
+        }
+      },
+      "reflection_input": {
+        "mean_difference_per_task": -17.666666666666668,
+        "total_difference": -530,
+        "paired_bootstrap_95_ci": [
+          -396.94166666666666,
+          363.0391666666662
+        ],
+        "two_sided_exact_sign_test": {
+          "positive": 11,
+          "negative": 14,
+          "ties": 5,
+          "exact_p": 0.6900379657745361
+        }
+      },
+      "reflection_output": {
+        "mean_difference_per_task": 40.233333333333334,
+        "total_difference": 1207,
+        "paired_bootstrap_95_ci": [
+          10.366666666666667,
+          71.80083333333326
+        ],
+        "two_sided_exact_sign_test": {
+          "positive": 15,
+          "negative": 9,
+          "ties": 6,
+          "exact_p": 0.30745625495910645
+        }
+      },
+      "total_input": {
+        "mean_difference_per_task": 358.6,
+        "total_difference": 10758,
+        "paired_bootstrap_95_ci": [
+          -13428.428333333333,
+          13521.949166666647
+        ],
+        "two_sided_exact_sign_test": {
+          "positive": 13,
+          "negative": 12,
+          "ties": 5,
+          "exact_p": 1.0
+        }
+      },
+      "total_output": {
+        "mean_difference_per_task": 8.0,
+        "total_difference": 240,
+        "paired_bootstrap_95_ci": [
+          -128.20083333333332,
+          138.46666666666667
+        ],
+        "two_sided_exact_sign_test": {
+          "positive": 13,
+          "negative": 12,
+          "ties": 5,
+          "exact_p": 1.0
+        }
+      },
+      "total_tokens": {
+        "mean_difference_per_task": 366.6,
+        "total_difference": 10998,
+        "paired_bootstrap_95_ci": [
+          -13438.235833333334,
+          13779.265833333331
+        ],
+        "two_sided_exact_sign_test": {
+          "positive": 13,
+          "negative": 12,
+          "ties": 5,
+          "exact_p": 1.0
+        }
+      }
+    },
+    "E-B": {
+      "action_input": {
+        "mean_difference_per_task": -12974.3,
+        "total_difference": -389229,
+        "paired_bootstrap_95_ci": [
+          -28688.525833333333,
+          3487.2383333333096
+        ],
+        "two_sided_exact_sign_test": {
+          "positive": 8,
+          "negative": 17,
+          "ties": 5,
+          "exact_p": 0.10775214433670044
+        }
+      },
+      "action_output": {
+        "mean_difference_per_task": -69.9,
+        "total_difference": -2097,
+        "paired_bootstrap_95_ci": [
+          -221.70083333333332,
+          84.16749999999993
+        ],
+        "two_sided_exact_sign_test": {
+          "positive": 8,
+          "negative": 17,
+          "ties": 5,
+          "exact_p": 0.10775214433670044
+        }
+      },
+      "reflection_input": {
+        "mean_difference_per_task": -314.6,
+        "total_difference": -9438,
+        "paired_bootstrap_95_ci": [
+          -743.9358333333333,
+          103.20333333333305
+        ],
+        "two_sided_exact_sign_test": {
+          "positive": 14,
+          "negative": 11,
+          "ties": 5,
+          "exact_p": 0.6900379657745361
+        }
+      },
+      "reflection_output": {
+        "mean_difference_per_task": -220.83333333333334,
+        "total_difference": -6625,
+        "paired_bootstrap_95_ci": [
+          -273.1333333333333,
+          -167.9325000000001
+        ],
+        "two_sided_exact_sign_test": {
+          "positive": 0,
+          "negative": 24,
+          "ties": 6,
+          "exact_p": 1.1920928955078125e-07
+        }
+      },
+      "total_input": {
+        "mean_difference_per_task": -13288.9,
+        "total_difference": -398667,
+        "paired_bootstrap_95_ci": [
+          -29572.013333333336,
+          3287.5766666666427
+        ],
+        "two_sided_exact_sign_test": {
+          "positive": 8,
+          "negative": 17,
+          "ties": 5,
+          "exact_p": 0.10775214433670044
+        }
+      },
+      "total_output": {
+        "mean_difference_per_task": -290.73333333333335,
+        "total_difference": -8722,
+        "paired_bootstrap_95_ci": [
+          -474.66833333333335,
+          -108.43083333333355
+        ],
+        "two_sided_exact_sign_test": {
+          "positive": 5,
+          "negative": 20,
+          "ties": 5,
+          "exact_p": 0.004077315330505371
+        }
+      },
+      "total_tokens": {
+        "mean_difference_per_task": -13579.633333333333,
+        "total_difference": -407389,
+        "paired_bootstrap_95_ci": [
+          -30119.824166666665,
+          3005.2466666666564
+        ],
+        "two_sided_exact_sign_test": {
+          "positive": 8,
+          "negative": 17,
+          "ties": 5,
+          "exact_p": 0.10775214433670044
+        }
+      }
+    },
+    "C-D": {
+      "action_input": {
+        "mean_difference_per_task": 2808.4,
+        "total_difference": 84252,
+        "paired_bootstrap_95_ci": [
+          -13844.096666666668,
+          19831.72083333332
+        ],
+        "two_sided_exact_sign_test": {
+          "positive": 11,
+          "negative": 14,
+          "ties": 5,
+          "exact_p": 0.6900379657745361
+        }
+      },
+      "action_output": {
+        "mean_difference_per_task": 36.266666666666666,
+        "total_difference": 1088,
+        "paired_bootstrap_95_ci": [
+          -112.83333333333333,
+          185.4
+        ],
+        "two_sided_exact_sign_test": {
+          "positive": 14,
+          "negative": 11,
+          "ties": 5,
+          "exact_p": 0.6900379657745361
+        }
+      },
+      "reflection_input": {
+        "mean_difference_per_task": -59.3,
+        "total_difference": -1779,
+        "paired_bootstrap_95_ci": [
+          -628.335,
+          518.3433333333325
+        ],
+        "two_sided_exact_sign_test": {
+          "positive": 17,
+          "negative": 8,
+          "ties": 5,
+          "exact_p": 0.10775214433670044
+        }
+      },
+      "reflection_output": {
+        "mean_difference_per_task": -11.666666666666666,
+        "total_difference": -350,
+        "paired_bootstrap_95_ci": [
+          -36.833333333333336,
+          13.434166666666593
+        ],
+        "two_sided_exact_sign_test": {
+          "positive": 9,
+          "negative": 16,
+          "ties": 5,
+          "exact_p": 0.2295229434967041
+        }
+      },
+      "total_input": {
+        "mean_difference_per_task": 2749.1,
+        "total_difference": 82473,
+        "paired_bootstrap_95_ci": [
+          -14139.2475,
+          19958.05333333331
+        ],
+        "two_sided_exact_sign_test": {
+          "positive": 11,
+          "negative": 14,
+          "ties": 5,
+          "exact_p": 0.6900379657745361
+        }
+      },
+      "total_output": {
+        "mean_difference_per_task": 24.6,
+        "total_difference": 738,
+        "paired_bootstrap_95_ci": [
+          -136.70499999999998,
+          183.63416666666657
+        ],
+        "two_sided_exact_sign_test": {
+          "positive": 14,
+          "negative": 10,
+          "ties": 6,
+          "exact_p": 0.5412561893463135
+        }
+      },
+      "total_tokens": {
+        "mean_difference_per_task": 2773.7,
+        "total_difference": 83211,
+        "paired_bootstrap_95_ci": [
+          -14583.616666666667,
+          20298.244166666664
+        ],
+        "two_sided_exact_sign_test": {
+          "positive": 11,
+          "negative": 14,
+          "ties": 5,
+          "exact_p": 0.6900379657745361
+        }
+      }
+    }
+  },
+  "paired_first_reflection": {
+    "D-B": {
+      "n_common_initial_failures": 25,
+      "output_tokens": {
+        "mean_difference": -151.48,
+        "paired_bootstrap_95_ci": [
+          -160.08,
+          -142.2390000000001
+        ],
+        "two_sided_exact_sign_test": {
+          "positive": 0,
+          "negative": 25,
+          "ties": 0,
+          "exact_p": 5.960464477539063e-08
+        }
+      },
+      "words_whitespace": {
+        "mean_difference": -102.12,
+        "paired_bootstrap_95_ci": [
+          -108.92,
+          -94.56
+        ],
+        "two_sided_exact_sign_test": {
+          "positive": 0,
+          "negative": 25,
+          "ties": 0,
+          "exact_p": 5.960464477539063e-08
+        }
+      }
+    },
+    "E-C": {
+      "n_common_initial_failures": 25,
+      "output_tokens": {
+        "mean_difference": 12.4,
+        "paired_bootstrap_95_ci": [
+          -5.36,
+          29.56
+        ],
+        "two_sided_exact_sign_test": {
+          "positive": 14,
+          "negative": 10,
+          "ties": 1,
+          "exact_p": 0.5412561893463135
+        }
+      },
+      "words_whitespace": {
+        "mean_difference": 9.56,
+        "paired_bootstrap_95_ci": [
+          -2.68,
+          21.68
+        ],
+        "two_sided_exact_sign_test": {
+          "positive": 14,
+          "negative": 9,
+          "ties": 2,
+          "exact_p": 0.4048728942871094
+        }
+      }
+    }
+  },
+  "inference_note": "20,000 task-paired bootstrap draws, percentile CI; exact two-sided sign test ignores ties and tests the direction count, not the mean difference. Reflection-call counts depend on prior action outcomes. No human judgment of reflection completeness is included."
+}

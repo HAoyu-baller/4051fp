@@ -32,6 +32,23 @@ The four new contrasts use one exploratory Holm family. D and B each solved 12 t
 
 There were 47 B reflections, 45 D, 43 E, and 43 C. The counts reaching the shared 256-token cap were 45, 0, 2, and 0, respectively. With whitespace-separated word counting, the counts over 100 words were 47, 6, 14, and 2. This word rule is descriptive; no word-length validator was used online.
 
+## Task-paired token audit
+
+The [event-level audit](scripts/audit_tokens.py) reads the original A/B/C and new D/E archives, checks each task's call totals against its recorded result, and exports [one row per task](outputs/per_task_tokens.csv), [one row per reflection](outputs/per_reflection.csv), and [full paired results](outputs/token_audit.json). E has **no 100-word instruction or word-count truncation**. Like B/C/D, it does have the shared `max_new_tokens=256` reflection cap. Its run metadata and every saved reflection call confirm that value.
+
+| Condition | Reflections | Mean words | Median words | Mean reflection output tokens | Hit 256-token cap | Action output tokens | Reflection output tokens |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| B | 47 | 176.3 | 178 | 255.5 | 45/47 | 40,535 | 12,008 |
+| C | 43 | 67.2 | 66 | 97.1 | 0/43 | 39,405 | 4,176 |
+| D | 45 | 78.4 | 77 | 100.6 | 0/45 | 38,317 | 4,526 |
+| E | 43 | 87.6 | 72 | 125.2 | 2/43 | 38,438 | 5,383 |
+
+D and B share only 8 of their 12 successful task IDs: 4 are D-only and 4 B-only. E and C share 11 of their 14 successful task IDs: 3 are E-only and 3 C-only. The exact IDs are in `token_audit.json`. Thus equal aggregate success does not mean identical solved tasks.
+
+For D−B, reflection output fell by 7,482 tokens across 30 tasks (−249.4 per task, task-paired bootstrap 95% CI [−295.3, −200.3]); action output fell by 2,218 (−73.9 per task, CI [−174.7, 18.4]). For E−C, reflection output rose by 1,207 tokens (+40.2 per task, CI [+10.4, +71.8]), while action output fell by 967 (−32.2 per task, CI [−152.9, +81.2]). Their combined output differed by only +240 tokens, explaining why the total output counts look similar. Their input counts are dominated by action prompts (E: 3,837,509 action input vs. 116,215 reflection input; C: 3,826,221 vs. 116,745), making total input counts still less informative about reflection length.
+
+The cleaner prompt comparison uses the first reflection after the same initial failure on 25 paired task IDs. D−B was −151.5 output tokens per first reflection (95% CI [−160.1, −142.2]; exact sign-test p < .001). E−C was +12.4 (95% CI [−5.4, +29.6]; exact sign-test p = .541). The sign test evaluates the direction count, whereas the bootstrap interval estimates the mean task difference; these answer different questions. Later action outcomes can change the number and content of reflections, so the all-call differences are workload costs rather than a pure prompt effect. All 43 E reflections contain the three requested field labels, as do all 43 C reflections. This syntactic check does not establish factual correctness or semantic completeness. These post-hoc tests are exploratory. In particular, E is much shorter than the original B prompt despite lacking a 100-word request, but it is not established as shorter than C.
+
 D and E each completed all 30 tasks with no run error. Their first attempts matched the corresponding original B task on initial state, seed, rendered action prompt, action sequence, feedback, and outcome for all 30 tasks. D used 0.419 and E 0.424 measured RTX 5090 card-hours. These new runs were launched directly on the held-out roster. A separate development smoke test and human reflection-quality annotations were not completed for this addendum, so no claim about diagnostic accuracy is made from the ablation.
 
 ## Data and reproduction
